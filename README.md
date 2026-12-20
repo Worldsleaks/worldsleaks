@@ -4,20 +4,43 @@
 
 # Worldsleaks
 
-### Cybersecurity · DFIR
+### Security Operations · Incident Response · DFIR
 
-*From security telemetry to actionable investigations.*
+*Turning security telemetry into reliable investigations and building tools that make the work better.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-Worldsleaks-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/Worldsleaks)
 [![X](https://img.shields.io/badge/X-%40Worldsleaks-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Worldsleaks)
+[![Achievements](https://img.shields.io/badge/GitHub-Achievements-8957e5?style=flat-square&logo=github&logoColor=white)](https://github.com/Worldsleaks?tab=achievements)
 
 </div>
 
 ## About me
 
-I'm a cybersecurity professional focused on **Security Operations, Incident Response and Digital Forensics (DFIR)**. I build repeatable, evidence-driven investigation workflows and explore how automation can make security teams more effective.
+I'm a cybersecurity professional working across **Security Operations, Incident Response and Digital Forensics**. My focus is evidence-driven investigation, endpoint and network telemetry, threat hunting, detection logic and repeatable security automation.
 
-Outside the SOC, I enjoy creating software, designing interactive experiences and learning Japanese.
+Beyond cybersecurity, I build software and interactive experiences, especially projects at the intersection of technology, creativity and Japanese language learning.
+
+## Featured project
+
+### [ArtifactHog](https://github.com/Worldsleaks/ArtifactHog)
+
+**Cross-platform DFIR & evidence acquisition toolkit**
+
+[![Windows CI](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-windows.yml/badge.svg)](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-windows.yml)
+[![Linux CI](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-linux.yml/badge.svg)](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-linux.yml)
+[![Stars](https://img.shields.io/github/stars/Worldsleaks/ArtifactHog?style=flat-square&logo=github)](https://github.com/Worldsleaks/ArtifactHog/stargazers)
+
+Independent collectors for authorized live evidence acquisition, with per-artifact collection status, SHA-256 manifests, verified evidence archives and non-destructive output handling.
+
+| Windows | Linux |
+| :--- | :--- |
+| Standalone PowerShell collector | Static Go executable |
+| System, process, network and EVTX artefacts | Procfs, network, services, package and log artefacts |
+| PowerShell 5.1 and 7 validation | AMD64, ARM64, PowerPC and IBM Z builds |
+
+[Explore ArtifactHog](https://github.com/Worldsleaks/ArtifactHog) · [Windows guide](https://github.com/Worldsleaks/ArtifactHog/tree/main/windows) · [Linux guide](https://github.com/Worldsleaks/ArtifactHog/tree/main/linux)
+
+*Public repository · Active development · Release candidate*
 
 ## Currently building
 
@@ -27,12 +50,12 @@ Outside the SOC, I enjoy creating software, designing interactive experiences an
 
 ### 🌸 Nihongo Life · 日本語ライフ
 
-![Status](https://img.shields.io/badge/Status-In_development-2EA043?style=flat-square)
 ![Godot](https://img.shields.io/badge/Godot_4-478CBF?style=flat-square&logo=godotengine&logoColor=white)
+![In development](https://img.shields.io/badge/In_development-2EA043?style=flat-square)
 
-An offline 2D life simulator set in a fictional Japanese neighborhood. Learn Japanese naturally through everyday activities, stories, relationships, and contextual language practice.
+An offline 2D life simulator set in a fictional Japanese neighborhood, where players learn Japanese through daily activities, conversations, relationships and contextual language practice.
 
-**Focus:** immersive language learning, game systems, narrative design and kanji.
+**Focus:** game systems, narrative design, immersive learning and kanji.
 
 *Private repository · PC game*
 
@@ -41,65 +64,44 @@ An offline 2D life simulator set in a fictional Japanese neighborhood. Learn Jap
 
 ### 光 Hikari Academy
 
-![Status](https://img.shields.io/badge/Status-In_development-2EA043?style=flat-square)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-222222?style=flat-square&logo=supabase&logoColor=3ECF8E)
 
 A cross-device Japanese learning web application for Spanish-speaking beginners, with guided N5 study, adaptive spaced repetition and interactive exercises.
 
 **Focus:** vocabulary, grammar, listening, handwriting and personal learning progress.
 
-*Private repository · Web application*
+*Private repository · Web application in development*
 
 </td>
 </tr>
 </table>
 
-## Cybersecurity projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [ODIN — DFIR Endgame](https://github.com/Worldsleaks/DFIR-Powershell)
-
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-
-Windows forensic artefact collection toolkit, designed to support incident investigations and Microsoft Defender for Endpoint Live Response.
-
-[Explore repository →](https://github.com/Worldsleaks/DFIR-Powershell)
-
-</td>
-<td width="50%" valign="top">
+## Other cybersecurity work
 
 ### [Bug Bounty Hub](https://github.com/Worldsleaks/BugBountyHub)
 
-![Web Security](https://img.shields.io/badge/Web_Security-DF7922?style=flat-square)
-
-Knowledge-sharing space dedicated to web application security, auditing and defensive hardening.
-
-[Explore repository →](https://github.com/Worldsleaks/BugBountyHub)
-
-</td>
-</tr>
-</table>
+A public knowledge-sharing project dedicated to web application security, auditing and defensive hardening.
 
 ## Technical focus
 
 | Security & DFIR | Engineering & development |
-| --- | --- |
-| Security Operations & alert triage | Python, PowerShell and Bash automation |
-| Incident response & endpoint forensics | Git, testing and reproducible workflows |
+| :--- | :--- |
+| Security Operations & alert triage | PowerShell, Go, Python & Bash |
+| Incident response & endpoint forensics | Git, CI/CD and reproducible testing |
 | Threat hunting & detection logic | Web development and game engineering |
-| SIEM, EDR & network telemetry | AI-assisted development and continuous learning |
+| SIEM, EDR & network telemetry | Automation and evidence-oriented tooling |
 
 ### Toolbox
 
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-343434?style=flat-square&logo=linux&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -112,6 +114,6 @@ Knowledge-sharing space dedicated to web application security, auditing and defe
 
 **Curiosity. Evidence. Continuous learning.**
 
-[Explore my repositories](https://github.com/Worldsleaks?tab=repositories) · [Connect on X](https://x.com/Worldsleaks)
+[Explore my repositories](https://github.com/Worldsleaks?tab=repositories) · [GitHub achievements](https://github.com/Worldsleaks?tab=achievements) · [Connect on X](https://x.com/Worldsleaks)
 
 </div>
