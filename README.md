@@ -4,7 +4,7 @@
 
 # Worldsleaks
 
-### Cybersecurity · DFIR · Creative Engineering
+### Cybersecurity · DFIR
 
 *From security telemetry to actionable investigations.*
 
