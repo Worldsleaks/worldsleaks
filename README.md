@@ -20,27 +20,35 @@ I'm a cybersecurity professional working across **Security Operations, Incident 
 
 Beyond cybersecurity, I build software and interactive experiences, especially projects at the intersection of technology, creativity and Japanese language learning.
 
-## Featured project
+## Featured cybersecurity project
 
 ### [ArtifactHog](https://github.com/Worldsleaks/ArtifactHog)
 
-**Cross-platform DFIR & evidence acquisition toolkit**
+**Cross-platform DFIR · evidence acquisition, integrity verification and release engineering**
+
+[![ArtifactHog project artwork](https://raw.githubusercontent.com/Worldsleaks/ArtifactHog/main/assets/artifacthog-banner.png)](https://github.com/Worldsleaks/ArtifactHog)
 
 [![Windows CI](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-windows.yml/badge.svg)](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-windows.yml)
 [![Linux CI](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-linux.yml/badge.svg)](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-linux.yml)
+[![Verify CI](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-verify.yml/badge.svg)](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-verify.yml)
 [![Stars](https://img.shields.io/github/stars/Worldsleaks/ArtifactHog?style=flat-square&logo=github)](https://github.com/Worldsleaks/ArtifactHog/stargazers)
 
-Independent collectors for authorized live evidence acquisition, with per-artifact collection status, SHA-256 manifests, verified evidence archives and non-destructive output handling.
+A toolkit for authorized live evidence acquisition and offline validation, with independent Windows and Linux collectors and a versioned evidence contract.
 
-| Windows | Linux |
+| Component | Capabilities |
 | :--- | :--- |
-| Standalone PowerShell collector | Static Go executable |
-| System, process, network and EVTX artefacts | Procfs, network, services, package and log artefacts |
-| PowerShell 5.1 and 7 validation | AMD64, ARM64, PowerPC and IBM Z builds |
+| **Windows collector** | PowerShell 5.1/7; system, process, network and EVTX artefacts |
+| **Linux collector** | Static Go executable; process, system, network, service and log artefacts; four architecture builds |
+| **ArtifactHog Verify** | Read-only integrity validation of sealed directories and ZIPs on Windows, Linux and macOS; SHA-256, path checks and machine-readable results |
+| **Release engineering** | Automated candidate builds, scoped CycloneDX SBOM, checksums and a gated build-provenance workflow |
 
-[Explore ArtifactHog](https://github.com/Worldsleaks/ArtifactHog) · [Windows guide](https://github.com/Worldsleaks/ArtifactHog/tree/main/windows) · [Linux guide](https://github.com/Worldsleaks/ArtifactHog/tree/main/linux)
+[Explore ArtifactHog](https://github.com/Worldsleaks/ArtifactHog) · [Verify](https://github.com/Worldsleaks/ArtifactHog/tree/main/verify) · [Evidence contract](https://github.com/Worldsleaks/ArtifactHog/tree/main/schemas) · [Roadmap](https://github.com/Worldsleaks/ArtifactHog/blob/main/ROADMAP.md) · [CI downloads](https://github.com/Worldsleaks/ArtifactHog/actions)
 
-*Public repository · Active development · Release candidate*
+*Public repository · 2.2 release-candidate series · Enterprise validation and permanent release publication pending.*
+
+## Research direction · Model Context Protocol (MCP)
+
+I'm exploring secure, local-first MCP integrations for security analysts: verified evidence access, structured incident triage, reproducible detection testing and controlled threat-intelligence enrichment. These are research directions, not announced products. The design priorities are least privilege, read-only tools by default, explicit consent, auditability and synthetic test data.
 
 ## Currently building
 
@@ -90,7 +98,7 @@ A public knowledge-sharing project dedicated to web application security, auditi
 | Security Operations & alert triage | PowerShell, Go, Python & Bash |
 | Incident response & endpoint forensics | Git, CI/CD and reproducible testing |
 | Threat hunting & detection logic | Web development and game engineering |
-| SIEM, EDR & network telemetry | Automation and evidence-oriented tooling |
+| SIEM, EDR & network telemetry | Automation, MCP research & evidence-oriented tooling |
 
 ### Toolbox
 
