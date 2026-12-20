@@ -44,7 +44,9 @@ A toolkit for authorized live evidence acquisition and offline validation, with 
 
 [Explore ArtifactHog](https://github.com/Worldsleaks/ArtifactHog) · [Verify](https://github.com/Worldsleaks/ArtifactHog/tree/main/verify) · [Evidence contract](https://github.com/Worldsleaks/ArtifactHog/tree/main/schemas) · [Roadmap](https://github.com/Worldsleaks/ArtifactHog/blob/main/ROADMAP.md) · [CI downloads](https://github.com/Worldsleaks/ArtifactHog/actions)
 
-*Public repository · 2.2 release-candidate series · Enterprise validation and permanent release publication pending.*
+*Public repository · 2.2.0-rc.1 published prerelease · 2.2.0-rc.2 hotfix source validated in CI · Enterprise validation pending.*
+
+[Published prerelease](https://github.com/Worldsleaks/ArtifactHog/releases/tag/v2.2.0-rc.1) · [Current candidate source and build instructions](https://github.com/Worldsleaks/ArtifactHog/blob/main/RELEASING.md)
 
 ## Research direction · Model Context Protocol (MCP)
 
