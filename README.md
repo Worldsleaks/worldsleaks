@@ -135,12 +135,12 @@ Designed for authorized investigations: offline by default, verified source reco
 
 **Open-source Japanese learning engine · MIT**
 
-[![Version](https://img.shields.io/badge/version-0.5.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.8.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
 [![MIT](https://img.shields.io/badge/license-MIT-0d9488?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/LICENSE)
 
 - 208 core hiragana/katakana entries and phonetics analysis.
-- 168 original Spanish-language practice exercises (164 in hiragana mode), including 144 new grammar exercises across 12 lessons and 36 concepts.
-- Distinct recognition and production evidence, delayed recall and adaptive review.
+- 804 original Spanish-language practice exercises (788 in hiragana mode), covering 12 lesson groups and 36 grammar concepts.
+- Versioned adaptive N5 diagnostics, 192 conjugation exercises and relative forgetting-priority estimates.
 - Dependency-free JavaScript, Node.js CLI and offline-friendly library.
 
 **[Explore KanaForge](https://github.com/Worldsleaks/kanaforge)** · [Documentation](https://github.com/Worldsleaks/kanaforge/blob/main/README.md)
@@ -152,13 +152,13 @@ Designed for authorized investigations: offline by default, verified source reco
 
 **Japanese study companion for Spanish-speaking beginners**
 
-[![Version](https://img.shields.io/badge/version-1.2.0-2ea44f?style=flat-square)](https://hikari-academy.vercel.app)
+[![Version](https://img.shields.io/badge/version-1.5.0-2ea44f?style=flat-square)](https://hikari-academy.vercel.app)
 [![Practice](https://img.shields.io/badge/practice-guest-52529b?style=flat-square)](https://hikari-academy.vercel.app/practice.html)
 
-- 12 guided N5 lessons and a configurable KanaForge workshop.
-- Lesson/concept mastery, personalized review and progress diagnostics.
+- 12 guided N5 lessons linked to the KanaForge workshop, with integrated grammar, vocabulary, reading and listening practice.
+- Personalized 5/10/15/30-minute sessions, 7/30/90-day comparisons and adaptive diagnostic exams.
 - Responsive web app, offline practice and account-based cross-device progress.
-- Round and hint resumption without storing typed answers.
+- Versioned exam replay and conflict-aware cross-device progress without storing typed answers.
 
 **[Open Hikari](https://hikari-academy.vercel.app)** · [Try without an account](https://hikari-academy.vercel.app/practice.html)
 
