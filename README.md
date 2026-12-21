@@ -12,7 +12,7 @@
 [![X](https://img.shields.io/badge/X-%40Worldsleaks-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Worldsleaks)
 [![Achievements](https://img.shields.io/badge/Achievements-GitHub-8957e5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Worldsleaks?tab=achievements)
 
-[🛠️ Projects](#projects) · [🧰 Tech stack](#tech-stack) · [🌸 Beyond cybersecurity](#beyond-cybersecurity)
+[🛠️ Projects](#projects) · [🧰 Tech stack](#tech-stack) · [🇯🇵 Japanese learning](#japanese-learning) · [🌸 Beyond cybersecurity](#beyond-cybersecurity)
 
 </div>
 
@@ -122,6 +122,51 @@ Designed for authorized investigations: offline by default, verified source reco
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-222222?style=flat-square&logo=supabase&logoColor=3ECF8E)
+
+<a name="japanese-learning"></a>
+
+## 🇯🇵 Japanese learning ecosystem
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### かな [KanaForge](https://github.com/Worldsleaks/kanaforge)
+
+**Open-source Japanese learning engine · MIT**
+
+[![Version](https://img.shields.io/badge/version-0.5.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
+[![MIT](https://img.shields.io/badge/license-MIT-0d9488?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/LICENSE)
+
+- 208 core hiragana/katakana entries and phonetics analysis.
+- 168 original Spanish-language practice exercises (164 in hiragana mode), including 144 new grammar exercises across 12 lessons and 36 concepts.
+- Distinct recognition and production evidence, delayed recall and adaptive review.
+- Dependency-free JavaScript, Node.js CLI and offline-friendly library.
+
+**[Explore KanaForge](https://github.com/Worldsleaks/kanaforge)** · [Documentation](https://github.com/Worldsleaks/kanaforge/blob/main/README.md)
+
+</td>
+<td width="50%" valign="top">
+
+### 光 [Hikari Academy](https://hikari-academy.vercel.app)
+
+**Japanese study companion for Spanish-speaking beginners**
+
+[![Version](https://img.shields.io/badge/version-1.2.0-2ea44f?style=flat-square)](https://hikari-academy.vercel.app)
+[![Practice](https://img.shields.io/badge/practice-guest-52529b?style=flat-square)](https://hikari-academy.vercel.app/practice.html)
+
+- 12 guided N5 lessons and a configurable KanaForge workshop.
+- Lesson/concept mastery, personalized review and progress diagnostics.
+- Responsive web app, offline practice and account-based cross-device progress.
+- Round and hint resumption without storing typed answers.
+
+**[Open Hikari](https://hikari-academy.vercel.app)** · [Try without an account](https://hikari-academy.vercel.app/practice.html)
+
+</td>
+</tr>
+</table>
+
+**KanaForge** supplies the reusable learning logic; **Hikari Academy** applies it in a guided web learning experience. Both use independently written practice aligned approximately with GENKI I objectives, without affiliation or reproduction of the textbook.
 
 <a name="beyond-cybersecurity"></a>
 
