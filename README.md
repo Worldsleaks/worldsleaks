@@ -146,7 +146,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 - 2,519 active original Spanish-language practice exercises (2,149 in the initial kana stage), covering 12 lesson groups, 36 mastery anchors and 73 supplementary grammar subtopics.
 - Versioned adaptive N5 diagnostics, 192 conjugation exercises and relative forgetting-priority estimates.
 - 544 vocabulary records, 37 readings, 24 conversations, 36 optional listening scripts and 114 contextual kanji.
-- 36 guided grammar lessons with 72 annotated examples and common pitfalls; study is separate from scored practice.
+- 36 guided grammar topics with 72 annotated examples and common pitfalls; study is separate from scored practice.
 - Dependency-free JavaScript, Node.js CLI and offline-friendly library.
 
 **[Explore KanaForge](https://github.com/Worldsleaks/kanaforge)** · [Documentation](https://github.com/Worldsleaks/kanaforge/blob/main/README.md)
@@ -158,11 +158,11 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **Japanese study companion for Spanish-speaking beginners**
 
-[![Repository version](https://img.shields.io/badge/repository-2.5.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/hikari-academy/blob/main/README.md)
+[![Repository version](https://img.shields.io/badge/repository-2.6.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/hikari-academy/blob/main/README.md)
 [![Practice](https://img.shields.io/badge/practice-guest-52529b?style=flat-square)](https://hikari-academy.vercel.app/practice.html)
 
-- 12 guided N5 lessons and 204 route steps linked to KanaForge 0.14.0, with integrated grammar, vocabulary, reading and optional listening practice.
-- Focused original GENKI I companion reinforcement with lesson-scoped study and practice; no additional test section.
+- 12 guided N5 lessons and 204 route steps linked to KanaForge 0.15.0, with integrated grammar, vocabulary, reading and optional listening practice.
+- 36 guided grammar topics with annotated original examples, translation reveal, common pitfalls and resumable practice using existing mastery targets.
 - Personalized 5/10/15/30-minute sessions, 7/30/90-day comparisons and adaptive diagnostic exams.
 - Responsive web app, offline practice and account-based cross-device progress.
 - Versioned exam replay and conflict-aware cross-device progress without storing typed answers.
