@@ -20,7 +20,7 @@ I'm a cybersecurity professional working across **Security Operations, Incident 
 
 Beyond cybersecurity, I build software and interactive experiences, especially projects at the intersection of technology, creativity and Japanese language learning.
 
-## Featured cybersecurity project
+## Featured cybersecurity projects
 
 ### [ArtifactHog](https://github.com/Worldsleaks/ArtifactHog)
 
@@ -56,6 +56,25 @@ A toolkit for authorized live evidence acquisition and offline forensic analysis
 *Public repository · 3.19.0 stable suite · collector/verifier components retain RC versions · PR #30 and all 22 release jobs passed; authorized live tenant and representative enterprise endpoint validation remain pending.*
 
 [Download 3.19.0](https://github.com/Worldsleaks/ArtifactHog/releases/tag/v3.19.0) · [Enterprise Incident Response guide](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/ENTERPRISE_GUIDE.md) · [AI-ready evidence guide](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/AI_READY_GUIDE.md) · [Release source and build instructions](https://github.com/Worldsleaks/ArtifactHog/blob/main/RELEASING.md)
+
+### [ChronoForge](https://github.com/Worldsleaks/chronoforge)
+
+**Evidence-first forensic timeline engineering · local investigation and AI-ready evidence**
+
+<a href="https://github.com/Worldsleaks/chronoforge"><img src="https://raw.githubusercontent.com/Worldsleaks/chronoforge/main/assets/chronoforge-banner.jpg" alt="ChronoForge — forensic timeline engineering" width="520"></a>
+
+[![CI](https://github.com/Worldsleaks/chronoforge/actions/workflows/ci.yml/badge.svg)](https://github.com/Worldsleaks/chronoforge/actions/workflows/ci.yml) [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/Worldsleaks/chronoforge) [![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square)](https://github.com/Worldsleaks/chronoforge/blob/main/LICENSE)
+
+An offline DFIR investigation engine that complements ArtifactHog: it normalizes heterogeneous evidence, builds an indexed SQLite timeline and enables source-linked investigation and privacy-minimized AI exports. Use the CLI independently or browse the local graphical workspace.
+
+- **Native artifacts:** EVTX (including an explicit precision-preserving adapter), NTFS MFT with sequence-aware path candidates, standard compressed MAM/Prefetch, browser history and source exports.
+- **Investigation:** precise UTC timeline, scoped queries, correlation leads, process lineage, source SHA-256, import coverage and analyst notes stored outside the sealed case.
+- **AI-assisted DFIR:** bounded pseudonymized JSONL chunks, coverage, citation IDs and verified ArtifactHog derivative imports; no external API or automatic upload.
+- **Validation:** 951 events in a verified seven-source public fixture replay; separate 1.1M-event synthetic benchmark (~2,671 events/s, ~43.5 MiB peak process RSS). See the documented limitations and methodology.
+
+[Explore ChronoForge](https://github.com/Worldsleaks/chronoforge) · [Validation](https://github.com/Worldsleaks/chronoforge/blob/main/docs/VALIDATION.md) · [AI analysis](https://github.com/Worldsleaks/chronoforge/blob/main/docs/AI_ANALYSIS.md) · [Roadmap](https://github.com/Worldsleaks/chronoforge/blob/main/docs/ROADMAP.md)
+
+*Public repository · 0.4.1 · MIT · CLI and local GUI*
 
 ## Research direction · Model Context Protocol (MCP)
 
