@@ -60,18 +60,18 @@
 
 ### ⏱️ [ChronoForge](https://github.com/Worldsleaks/chronoforge)
 
-**Advanced Forensic Investigation & Timeline Engineering**
+**Forensic Investigation & Signed Case Review**
 
-[![Version](https://img.shields.io/badge/version-0.5.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/chronoforge/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.9.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/chronoforge/blob/main/CHANGELOG.md)
 [![CI](https://github.com/Worldsleaks/chronoforge/actions/workflows/ci.yml/badge.svg)](https://github.com/Worldsleaks/chronoforge/actions/workflows/ci.yml)
 [![MIT](https://img.shields.io/badge/license-MIT-0d9488?style=flat-square)](https://github.com/Worldsleaks/chronoforge/blob/main/LICENSE)
 
-- Indexed UTC timelines and evidence-linked correlation.
-- Native EVTX, NTFS MFT and compressed Prefetch.
+- Indexed UTC timelines, native artifacts and 17 enterprise evidence profiles.
+- Interactive multi-host graphs and evidence-linked ATT&CK candidates.
+- Case comparison, executive/technical reporting and structured hypothesis checks.
+- Eight local read-only MCP tools and privacy-minimized AI exports.
+- Multi-signer Ed25519 analyst journal, signed checkpoints and review packages.
 - Offline CLI and graphical investigation workspace.
-- Multi-host correlation, evidence-linked attack-chain candidates and MITRE ATT&CK.
-- Case comparison, executive/technical reports and analyst hypotheses.
-- Privacy-minimized AI exports and optional read-only local MCP.
 
 **[🚀 Explore](https://github.com/Worldsleaks/chronoforge)** · [📖 Documentation](https://github.com/Worldsleaks/chronoforge/blob/main/README.md)
 
@@ -96,7 +96,7 @@ Designed for authorized investigations: offline by default, verified source reco
 - **Integrity & interoperability:** [Verifier](https://github.com/Worldsleaks/ArtifactHog/tree/main/verify) · [Evidence contract](https://github.com/Worldsleaks/ArtifactHog/tree/main/schemas) · [Analyst & MCP](https://github.com/Worldsleaks/ArtifactHog/tree/main/analyst) · [Microsoft connectors](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/MICROSOFT_GUIDE.md) · [Linux replay](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/LINUX_REPLAY_GUIDE.md)
 - **SOC & threat intelligence:** MISP, Google SecOps, VirusTotal/Google Threat Intelligence, Microsoft Sentinel and Defender XDR (opt-in, read-only, authorized integrations).
 - **Release engineering:** [ArtifactHog roadmap](https://github.com/Worldsleaks/ArtifactHog/blob/main/ROADMAP.md) · [Build instructions](https://github.com/Worldsleaks/ArtifactHog/blob/main/RELEASING.md) · [CI downloads](https://github.com/Worldsleaks/ArtifactHog/actions)
-- **ChronoForge:** [Advanced investigation](https://github.com/Worldsleaks/chronoforge/blob/main/docs/ADVANCED_INVESTIGATION.md) · [MCP](https://github.com/Worldsleaks/chronoforge/blob/main/docs/MCP.md) · [AI analysis](https://github.com/Worldsleaks/chronoforge/blob/main/docs/AI_ANALYSIS.md) · [Roadmap](https://github.com/Worldsleaks/chronoforge/blob/main/docs/ROADMAP.md)
+- **ChronoForge:** [Enterprise evidence](https://github.com/Worldsleaks/chronoforge/blob/main/docs/ENTERPRISE_EVIDENCE.md) · [Attack reconstruction](https://github.com/Worldsleaks/chronoforge/blob/main/docs/ATTACK_RECONSTRUCTION.md) · [Signed case review](https://github.com/Worldsleaks/chronoforge/blob/main/docs/FORENSIC_CASE_MANAGEMENT.md) · [MCP](https://github.com/Worldsleaks/chronoforge/blob/main/docs/MCP.md) · [AI analysis](https://github.com/Worldsleaks/chronoforge/blob/main/docs/AI_ANALYSIS.md) · [Roadmap](https://github.com/Worldsleaks/chronoforge/blob/main/docs/ROADMAP.md)
 - **Research direction:** controlled local MCP access, reproducible detection testing, evidence-bound AI review and privacy-preserving multi-host correlation.
 
 </details>
