@@ -39,20 +39,21 @@ A toolkit for authorized live evidence acquisition and offline forensic analysis
 | **Windows collector** | PowerShell 5.1/7; system, process, network and native EVTX acquisition; UTC timestamps |
 | **Linux collector** | Static Go executable; process, system, network, service and log artefacts; four architecture builds; Quick, Standard and Deep profiles; opt-in socket inode/PID correlation |
 | **ArtifactHog Verify** | Read-only integrity validation of sealed directories and ZIPs on Windows, Linux and macOS; SHA-256, path checks, v1 status-envelope validation and machine-readable results |
-| **Analyst engine** | Native EVTX decoding, UTC timelines, candidate socket/PID links, restricted Sigma rules, offline MISP IP enrichment, same-host comparison and HTML/CSV/JSON reports |
+| **Analyst engine** | Native EVTX decoding, UTC timelines, candidate socket/PID links, expanded Sigma rules with declared MITRE ATT&CK mappings, offline MISP IP enrichment, same-host comparison and HTML/CSV/JSON reports |
+| **SOC & threat intelligence** | Opt-in authenticated MISP, Google SecOps Chronicle v1 UDM IP pivots and VirusTotal/Google Threat Intelligence (Mandiant) lookups; local approval and evidence-linked references |
 | **Custody & interoperability** | Native age X25519 archive encryption, detached Ed25519 manifest signatures, Timesketch CSV/JSONL and ECS-compatible NDJSON subset |
 | **MCP** | Local stdio, read-only verified case catalogue, paginated timeline search and evidence references; explicit model-access consent |
 | **Release engineering** | Automated candidate builds, scoped CycloneDX SBOM, checksums and a gated build-provenance workflow |
 
 [Explore ArtifactHog](https://github.com/Worldsleaks/ArtifactHog) · [Analyst & MCP](https://github.com/Worldsleaks/ArtifactHog/tree/main/analyst) · [Verify](https://github.com/Worldsleaks/ArtifactHog/tree/main/verify) · [Evidence contract](https://github.com/Worldsleaks/ArtifactHog/tree/main/schemas) · [Roadmap](https://github.com/Worldsleaks/ArtifactHog/blob/main/ROADMAP.md) · [CI downloads](https://github.com/Worldsleaks/ArtifactHog/actions)
 
-*Public repository · 3.7.0-rc.1 source candidate · latest published prerelease 2.2.0-rc.1 · enterprise validation pending.*
+*Public repository · 3.11.0-rc.1 source candidate · latest published prerelease 2.2.0-rc.1 · enterprise validation pending.*
 
 [Published prerelease](https://github.com/Worldsleaks/ArtifactHog/releases/tag/v2.2.0-rc.1) · [Current candidate source and build instructions](https://github.com/Worldsleaks/ArtifactHog/blob/main/RELEASING.md)
 
 ## Research direction · Model Context Protocol (MCP)
 
-ArtifactHog includes a local-first read-only MCP server for verified offline evidence. I'm researching additional MCP workflows for structured incident triage, reproducible detection testing and controlled live threat-intelligence integrations. ArtifactHog already supports restricted offline Sigma rules and enrichment using local MISP exports. Future projects are research directions, not announced products. The design priorities are least privilege, explicit consent, auditability and synthetic test data.
+ArtifactHog includes a local-first read-only MCP server for verified offline evidence. ArtifactHog supports expanded offline Sigma detections with MITRE ATT&CK tags, local MISP enrichment and separate opt-in authenticated MISP, Google SecOps and VirusTotal/Google Threat Intelligence workflows. I'm researching additional MCP workflows for reproducible detection testing and controlled SOC investigation. Live provider integration is a source candidate with synthetic API contract tests; authorized tenant validation is pending. Future projects are research directions, not announced products. The design priorities are least privilege, explicit consent, auditability and synthetic test data.
 
 ## Currently building
 
