@@ -51,9 +51,9 @@ A toolkit for authorized live evidence acquisition and offline forensic analysis
 
 [Explore ArtifactHog](https://github.com/Worldsleaks/ArtifactHog) · [English user guide](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/USER_GUIDE.md) · [Case management guide](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/CASE_GUIDE.md) · [Desktop & bilingual reports](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/GUI_GUIDE.md) · [Analyst & MCP](https://github.com/Worldsleaks/ArtifactHog/tree/main/analyst) · [Verify](https://github.com/Worldsleaks/ArtifactHog/tree/main/verify) · [Evidence contract](https://github.com/Worldsleaks/ArtifactHog/tree/main/schemas) · [Roadmap](https://github.com/Worldsleaks/ArtifactHog/blob/main/ROADMAP.md) · [Microsoft connectors](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/MICROSOFT_GUIDE.md) · [Forensic validation](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/VALIDATION.md) · [Enterprise Linux replay](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/LINUX_REPLAY_GUIDE.md) · [CI downloads](https://github.com/Worldsleaks/ArtifactHog/actions)
 
-*Public repository · suite source 3.16.1 · collector/verifier components retain RC versions · synthetic native campaigns passed in PR #27; authorized live tenant and endpoint validation remain pending.*
+*Public repository · 3.16.1 stable suite · collector/verifier components retain RC versions · synthetic native campaigns passed in PR #27; authorized live tenant and endpoint validation remain pending.*
 
-[Latest validated release downloads](https://github.com/Worldsleaks/ArtifactHog/releases/latest) · [Release source and build instructions](https://github.com/Worldsleaks/ArtifactHog/blob/main/RELEASING.md)
+[Download 3.16.1](https://github.com/Worldsleaks/ArtifactHog/releases/tag/v3.16.1) · [Release source and build instructions](https://github.com/Worldsleaks/ArtifactHog/blob/main/RELEASING.md)
 
 ## Research direction · Model Context Protocol (MCP)
 
