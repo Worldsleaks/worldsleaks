@@ -89,6 +89,10 @@
 
 Designed for authorized investigations: offline by default, verified source records, explicit consent, and no automatic upload of evidence. Analysts can work with individual artifacts, sealed cases, or independently usable AI-ready exports.
 
+### 🛡️ BASTION Analyst — v0.4.0 (private development)
+
+Local-first SOC/DFIR workstation for structured evidence intake, timeline and indicator triage, evidence-linked investigation planning, and explicitly approved local ArtifactHog export execution. Windows portable design; ChronoForge verified file interchange. Development build, not a certified forensic or enterprise release.
+
 <details>
 <summary><b>📚 Technical documentation & research</b></summary>
 
