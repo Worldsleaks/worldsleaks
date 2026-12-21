@@ -12,7 +12,7 @@
 [![X](https://img.shields.io/badge/X-%40Worldsleaks-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Worldsleaks)
 [![Achievements](https://img.shields.io/badge/Achievements-GitHub-8957e5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Worldsleaks?tab=achievements)
 
-[🛠️ Projects](#projects) · [📊 Validation](#validation) · [🧰 Tech stack](#tech-stack) · [🌸 Beyond cybersecurity](#beyond-cybersecurity)
+[🛠️ Projects](#projects) · [🧰 Tech stack](#tech-stack) · [🌸 Beyond cybersecurity](#beyond-cybersecurity)
 
 </div>
 
@@ -96,18 +96,6 @@ Designed for authorized investigations: offline by default, verified source reco
 - **Research direction:** controlled local MCP access, reproducible detection testing, evidence-bound AI review and privacy-preserving multi-host correlation.
 
 </details>
-
-<a name="validation"></a>
-
-## 📊 Engineering in numbers
-
-| 🐗 ArtifactHog | ⏱️ ChronoForge | ⚡ ChronoForge |
-| :---: | :---: | :---: |
-| **22/22** | **951** | **1.1M** |
-| Release validation & publication jobs passed (3.23.0) | Verified events, seven public fixture sources | Synthetic timeline benchmark |
-| [Validation details](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/VALIDATION.md) | [Corpus methodology](https://github.com/Worldsleaks/chronoforge/blob/main/docs/VALIDATION.md) | [~2,671 events/s · ~43.5 MiB peak process RSS](https://github.com/Worldsleaks/chronoforge/blob/main/benchmarks/results/linux-1100000.json) |
-
-<sub>Reproducible validation and synthetic workloads; not enterprise certification. Production endpoint and tenant validation remain separate.</sub>
 
 <a name="tech-stack"></a>
 
