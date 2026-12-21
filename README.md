@@ -157,10 +157,11 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **Japanese study companion for Spanish-speaking beginners**
 
-[![Version](https://img.shields.io/badge/version-1.5.0-2ea44f?style=flat-square)](https://hikari-academy.vercel.app)
+[![Repository version](https://img.shields.io/badge/repository-2.5.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/hikari-academy/blob/main/README.md)
 [![Practice](https://img.shields.io/badge/practice-guest-52529b?style=flat-square)](https://hikari-academy.vercel.app/practice.html)
 
-- 12 guided N5 lessons linked to the KanaForge workshop, with integrated grammar, vocabulary, reading and listening practice.
+- 12 guided N5 lessons and 204 route steps linked to KanaForge 0.14.0, with integrated grammar, vocabulary, reading and optional listening practice.
+- Focused original GENKI I companion reinforcement with lesson-scoped study and practice; no additional test section.
 - Personalized 5/10/15/30-minute sessions, 7/30/90-day comparisons and adaptive diagnostic exams.
 - Responsive web app, offline practice and account-based cross-device progress.
 - Versioned exam replay and conflict-aware cross-device progress without storing typed answers.
