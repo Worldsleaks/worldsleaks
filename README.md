@@ -158,11 +158,11 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **Japanese study companion for Spanish-speaking beginners**
 
-[![Repository version](https://img.shields.io/badge/repository-2.6.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/hikari-academy/blob/main/README.md)
+[![Repository version](https://img.shields.io/badge/repository-2.7.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/hikari-academy/blob/main/README.md)
 [![Practice](https://img.shields.io/badge/practice-guest-52529b?style=flat-square)](https://hikari-academy.vercel.app/practice.html)
 
 - 12 guided N5 lessons and 204 route steps linked to KanaForge 0.15.0, with integrated grammar, vocabulary, reading and optional listening practice.
-- 36 guided grammar topics with annotated original examples, translation reveal, common pitfalls and resumable practice using existing mastery targets.
+- 36 guided grammar topics with 144 base practice targets, adaptive study recommendations, optional prerequisite support, and resumable focused practice based on shared readiness evidence.
 - Personalized 5/10/15/30-minute sessions, 7/30/90-day comparisons and adaptive diagnostic exams.
 - Responsive web app, offline practice and account-based cross-device progress.
 - Versioned exam replay and conflict-aware cross-device progress without storing typed answers.
