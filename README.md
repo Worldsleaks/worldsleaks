@@ -46,9 +46,12 @@
 - Verified evidence, SHA-256, custody and encrypted archives.
 - Offline analyst CLI, desktop workspace and multi-host investigations.
 - AI-ready exports, Sigma, threat intelligence and read-only MCP.
-- Deep Windows/Linux forensics and ChronoForge interoperability.
+- Advanced Windows artifact readers, enterprise Linux app/container metadata and ChronoForge interoperability.
+- Reproducible forensic corpus and evidence-bound AI hypothesis corroboration.
 
-**[⬇️ Download](https://github.com/Worldsleaks/ArtifactHog/releases/latest)** · [📖 User guide](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/USER_GUIDE.md)
+**v3.27.0 stable** · 22/22 release jobs passed; native and acquisition scope documented, not enterprise certification.
+
+**[⬇️ Download v3.27.0](https://github.com/Worldsleaks/ArtifactHog/releases/tag/v3.27.0)** · [📖 User guide](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/USER_GUIDE.md) · [🔎 Advanced forensics](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/ADVANCED_FORENSICS_GUIDE.md)
 
 </td>
 <td width="50%" valign="top">
@@ -89,7 +92,7 @@ Designed for authorized investigations: offline by default, verified source reco
 <details>
 <summary><b>📚 Technical documentation & research</b></summary>
 
-- **ArtifactHog:** [AI-ready evidence](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/AI_READY_GUIDE.md) · [Deep forensics](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/DEEP_FORENSICS_GUIDE.md) · [Enterprise IR](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/ENTERPRISE_GUIDE.md) · [Artifact review](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/ARTIFACT_GUIDE.md) · [Case management](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/CASE_GUIDE.md) · [Desktop & reports](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/GUI_GUIDE.md)
+- **ArtifactHog:** [Advanced Forensics & Evidence Corroboration](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/ADVANCED_FORENSICS_GUIDE.md) · [AI-ready evidence](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/AI_READY_GUIDE.md) · [Deep forensics](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/DEEP_FORENSICS_GUIDE.md) · [Enterprise IR](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/ENTERPRISE_GUIDE.md) · [Artifact review](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/ARTIFACT_GUIDE.md) · [Case management](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/CASE_GUIDE.md) · [Desktop & reports](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/GUI_GUIDE.md)
 - **Integrity & interoperability:** [Verifier](https://github.com/Worldsleaks/ArtifactHog/tree/main/verify) · [Evidence contract](https://github.com/Worldsleaks/ArtifactHog/tree/main/schemas) · [Analyst & MCP](https://github.com/Worldsleaks/ArtifactHog/tree/main/analyst) · [Microsoft connectors](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/MICROSOFT_GUIDE.md) · [Linux replay](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/LINUX_REPLAY_GUIDE.md)
 - **SOC & threat intelligence:** MISP, Google SecOps, VirusTotal/Google Threat Intelligence, Microsoft Sentinel and Defender XDR (opt-in, read-only, authorized integrations).
 - **Release engineering:** [ArtifactHog roadmap](https://github.com/Worldsleaks/ArtifactHog/blob/main/ROADMAP.md) · [Build instructions](https://github.com/Worldsleaks/ArtifactHog/blob/main/RELEASING.md) · [CI downloads](https://github.com/Worldsleaks/ArtifactHog/actions)
