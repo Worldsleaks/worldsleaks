@@ -135,12 +135,13 @@ Designed for authorized investigations: offline by default, verified source reco
 
 **Open-source Japanese learning engine · MIT**
 
-[![Version](https://img.shields.io/badge/version-0.8.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.14.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
 [![MIT](https://img.shields.io/badge/license-MIT-0d9488?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/LICENSE)
 
 - 208 core hiragana/katakana entries and phonetics analysis.
-- 804 original Spanish-language practice exercises (788 in hiragana mode), covering 12 lesson groups and 36 grammar concepts.
+- 2,519 active original Spanish-language practice exercises (2,149 in the initial kana stage), covering 12 lesson groups, 36 mastery anchors and 73 supplementary grammar subtopics.
 - Versioned adaptive N5 diagnostics, 192 conjugation exercises and relative forgetting-priority estimates.
+- 544 vocabulary records, 37 readings, 24 conversations, 36 optional listening scripts and 114 contextual kanji.
 - Dependency-free JavaScript, Node.js CLI and offline-friendly library.
 
 **[Explore KanaForge](https://github.com/Worldsleaks/kanaforge)** · [Documentation](https://github.com/Worldsleaks/kanaforge/blob/main/README.md)
