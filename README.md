@@ -139,7 +139,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **Open-source Japanese learning engine · MIT**
 
-[![Version](https://img.shields.io/badge/version-0.15.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.15.1-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
 [![MIT](https://img.shields.io/badge/license-MIT-0d9488?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/LICENSE)
 
 - 208 core hiragana/katakana entries and phonetics analysis.
@@ -147,6 +147,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 - Versioned adaptive N5 diagnostics, 192 conjugation exercises and relative forgetting-priority estimates.
 - 544 vocabulary records, 37 readings, 24 conversations, 36 optional listening scripts and 114 contextual kanji.
 - 36 guided grammar topics with 72 annotated examples and common pitfalls; study is separate from scored practice.
+- Editor-stage safeguards validate active prompts, feedback and hints while preserving historical banks and IDs.
 - Dependency-free JavaScript, Node.js CLI and offline-friendly library.
 
 **[Explore KanaForge](https://github.com/Worldsleaks/kanaforge)** · [Documentation](https://github.com/Worldsleaks/kanaforge/blob/main/README.md)
@@ -158,7 +159,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **Japanese study companion for Spanish-speaking beginners**
 
-[![Repository version](https://img.shields.io/badge/repository-2.9.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/hikari-academy/blob/main/README.md)
+[![Repository version](https://img.shields.io/badge/repository-2.9.1-2ea44f?style=flat-square)](https://github.com/Worldsleaks/hikari-academy/blob/main/README.md)
 [![Practice](https://img.shields.io/badge/practice-guest-52529b?style=flat-square)](https://hikari-academy.vercel.app/practice.html)
 
 - 12 guided N5 lessons and 204 route steps linked to KanaForge 0.15.0, with integrated grammar, vocabulary, reading and optional listening practice.
@@ -167,6 +168,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 - Personalized 5/10/15/30-minute sessions, 7/30/90-day comparisons and adaptive diagnostic exams.
 - Compact, responsive lesson navigation, keyboard and touch improvements, offline practice and account-based cross-device progress.
 - Versioned exam replay and conflict-aware cross-device progress without storing typed answers.
+- Tested direct PWA upgrade from production 1.5.0 to 2.9.1 in Chromium and WebKit, preserving study history and offline sessions.
 
 **[Open Hikari](https://hikari-academy.vercel.app)** · [Try without an account](https://hikari-academy.vercel.app/practice.html)
 
