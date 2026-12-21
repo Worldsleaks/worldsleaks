@@ -139,7 +139,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **Open-source Japanese learning engine · MIT**
 
-[![Version](https://img.shields.io/badge/version-0.15.1-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.16.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
 [![MIT](https://img.shields.io/badge/license-MIT-0d9488?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/LICENSE)
 
 - 208 core hiragana/katakana entries and phonetics analysis.
@@ -147,7 +147,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 - Versioned adaptive N5 diagnostics, 192 conjugation exercises and relative forgetting-priority estimates.
 - 544 vocabulary records, 37 readings, 24 conversations, 36 optional listening scripts and 114 contextual kanji.
 - 36 guided grammar topics with 72 annotated examples and common pitfalls; study is separate from scored practice.
-- Editor-stage safeguards validate active prompts, feedback and hints while preserving historical banks and IDs.
+- Editor-stage safeguards and curated answer alternatives; optional local feedback without rewriting historical banks or IDs.
 - Dependency-free JavaScript, Node.js CLI and offline-friendly library.
 
 **[Explore KanaForge](https://github.com/Worldsleaks/kanaforge)** · [Documentation](https://github.com/Worldsleaks/kanaforge/blob/main/README.md)
