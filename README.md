@@ -24,7 +24,7 @@ Beyond cybersecurity, I build software and interactive experiences, especially p
 
 ### [ArtifactHog](https://github.com/Worldsleaks/ArtifactHog)
 
-**Cross-platform DFIR · acquisition, verification, detection, threat intelligence, custody and MCP**
+**AI-ready cross-platform DFIR · acquisition, verification, detection, threat intelligence, custody and MCP**
 
 [![Windows CI](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-windows.yml/badge.svg)](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-windows.yml)
 [![Linux CI](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-linux.yml/badge.svg)](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-linux.yml)
@@ -38,8 +38,9 @@ A toolkit for authorized live evidence acquisition and offline forensic analysis
 
 | Component | Capabilities |
 | :--- | :--- |
-| **Windows collector** | PowerShell 5.1/7; Quick, Standard and Deep profiles; system, process, network and native EVTX acquisition; UTC timestamps |
-| **Linux collector** | Static Go executable; process, system, network, service and log artefacts; four architecture builds; Quick, Standard and Deep profiles; opt-in socket inode/PID correlation |
+| **Windows collector** | PowerShell 5.1/7; Quick, Standard and Deep profiles; system, process, network, persistence and expanded native EVTX acquisition; UTC timestamps |
+| **Linux collector** | Static Go executable; process, CPU tick samples, system, network, services, structured journal and bounded rotated logs; four architecture builds; Quick, Standard and Deep profiles; opt-in socket inode/PID correlation |
+| **AI-ready evidence** | Headless offline JSONL export by forensic category, independent chunks with case context, original and derived SHA-256, explicit collection coverage and opt-in real identifiers; no external AI dependency or upload |
 | **ArtifactHog Verify** | Read-only integrity validation of sealed directories and ZIPs on Windows, Linux and macOS; SHA-256, path checks, v1 status-envelope validation and machine-readable results |
 | **Analyst engine** | Native EVTX decoding, UTC timelines, candidate socket/PID links, conservative Sigma evaluation with declared MITRE ATT&CK mappings and explicit collection/parser limitations, offline MISP IP enrichment, same-host comparison and HTML/CSV/JSON reports |
 | **Case investigations** | Local SQLite case index, verified multi-host imports, bounded shared-IP and registered file-hash candidates, sixteen local persistence/anomaly/authentication candidate rules, analyst review history and executive/technical reports in English and Spanish |
@@ -51,9 +52,9 @@ A toolkit for authorized live evidence acquisition and offline forensic analysis
 
 [Explore ArtifactHog](https://github.com/Worldsleaks/ArtifactHog) · [English user guide](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/USER_GUIDE.md) · [Case management guide](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/CASE_GUIDE.md) · [Desktop & bilingual reports](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/GUI_GUIDE.md) · [Analyst & MCP](https://github.com/Worldsleaks/ArtifactHog/tree/main/analyst) · [Verify](https://github.com/Worldsleaks/ArtifactHog/tree/main/verify) · [Evidence contract](https://github.com/Worldsleaks/ArtifactHog/tree/main/schemas) · [Roadmap](https://github.com/Worldsleaks/ArtifactHog/blob/main/ROADMAP.md) · [Microsoft connectors](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/MICROSOFT_GUIDE.md) · [Forensic validation](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/VALIDATION.md) · [Enterprise Linux replay](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/LINUX_REPLAY_GUIDE.md) · [Collector-only and artifact review](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/ARTIFACT_GUIDE.md) · [CI downloads](https://github.com/Worldsleaks/ArtifactHog/actions)
 
-*Public repository · 3.16.2 stable suite · collector/verifier components retain RC versions · synthetic native campaigns passed in PR #28; authorized live tenant and endpoint validation remain pending.*
+*Public repository · 3.18.0 stable suite · collector/verifier components retain RC versions · PR #29 and all 22 release jobs passed; authorized live tenant and representative enterprise endpoint validation remain pending.*
 
-[Download 3.16.2](https://github.com/Worldsleaks/ArtifactHog/releases/tag/v3.16.2) · [Release source and build instructions](https://github.com/Worldsleaks/ArtifactHog/blob/main/RELEASING.md)
+[Download 3.18.0](https://github.com/Worldsleaks/ArtifactHog/releases/tag/v3.18.0) · [AI-ready evidence guide](https://github.com/Worldsleaks/ArtifactHog/blob/main/analyst/AI_READY_GUIDE.md) · [Release source and build instructions](https://github.com/Worldsleaks/ArtifactHog/blob/main/RELEASING.md)
 
 ## Research direction · Model Context Protocol (MCP)
 
