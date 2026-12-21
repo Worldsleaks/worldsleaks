@@ -24,7 +24,7 @@ Beyond cybersecurity, I build software and interactive experiences, especially p
 
 ### [ArtifactHog](https://github.com/Worldsleaks/ArtifactHog)
 
-**Cross-platform DFIR · acquisition, independent verification, forensic analysis and MCP**
+**Cross-platform DFIR · acquisition, verification, detection, threat intelligence, custody and MCP**
 
 [![Windows CI](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-windows.yml/badge.svg)](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-windows.yml)
 [![Linux CI](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-linux.yml/badge.svg)](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-linux.yml)
@@ -32,26 +32,27 @@ Beyond cybersecurity, I build software and interactive experiences, especially p
 [![Analyst CI](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-analyst.yml/badge.svg)](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-analyst.yml)
 [![Stars](https://img.shields.io/github/stars/Worldsleaks/ArtifactHog?style=flat-square&logo=github)](https://github.com/Worldsleaks/ArtifactHog/stargazers)
 
-A toolkit for authorized live evidence acquisition and offline forensic analysis. Independent Windows and Linux collectors share a versioned evidence contract, with verified provenance references and a local read-only MCP interface.
+A toolkit for authorized live evidence acquisition and offline forensic analysis. Independent Windows and Linux collectors share a versioned evidence contract. Offline analysis links findings to verified source records, supports detection and threat-intelligence enrichment, and preserves a local read-only MCP interface.
 
 | Component | Capabilities |
 | :--- | :--- |
 | **Windows collector** | PowerShell 5.1/7; system, process, network and native EVTX acquisition; UTC timestamps |
-| **Linux collector** | Static Go executable; process, system, network, service and log artefacts; four architecture builds; Quick, Standard and Deep profiles |
+| **Linux collector** | Static Go executable; process, system, network, service and log artefacts; four architecture builds; Quick, Standard and Deep profiles; opt-in socket inode/PID correlation |
 | **ArtifactHog Verify** | Read-only integrity validation of sealed directories and ZIPs on Windows, Linux and macOS; SHA-256, path checks, v1 status-envelope validation and machine-readable results |
-| **Analyst engine** | UTC timelines, candidate PID correlations, Linux TCP/UDP snapshots, HTML/CSV/JSON reports and report checksums |
+| **Analyst engine** | Native EVTX decoding, UTC timelines, candidate socket/PID links, restricted Sigma rules, offline MISP IP enrichment, same-host comparison and HTML/CSV/JSON reports |
+| **Custody & interoperability** | Native age X25519 archive encryption, detached Ed25519 manifest signatures, Timesketch CSV/JSONL and ECS-compatible NDJSON subset |
 | **MCP** | Local stdio, read-only verified case catalogue, paginated timeline search and evidence references; explicit model-access consent |
 | **Release engineering** | Automated candidate builds, scoped CycloneDX SBOM, checksums and a gated build-provenance workflow |
 
 [Explore ArtifactHog](https://github.com/Worldsleaks/ArtifactHog) · [Analyst & MCP](https://github.com/Worldsleaks/ArtifactHog/tree/main/analyst) · [Verify](https://github.com/Worldsleaks/ArtifactHog/tree/main/verify) · [Evidence contract](https://github.com/Worldsleaks/ArtifactHog/tree/main/schemas) · [Roadmap](https://github.com/Worldsleaks/ArtifactHog/blob/main/ROADMAP.md) · [CI downloads](https://github.com/Worldsleaks/ArtifactHog/actions)
 
-*Public repository · 3.0.0-rc.2 source candidate · latest published prerelease 2.2.0-rc.1 · enterprise validation pending.*
+*Public repository · 3.7.0-rc.1 source candidate · latest published prerelease 2.2.0-rc.1 · enterprise validation pending.*
 
 [Published prerelease](https://github.com/Worldsleaks/ArtifactHog/releases/tag/v2.2.0-rc.1) · [Current candidate source and build instructions](https://github.com/Worldsleaks/ArtifactHog/blob/main/RELEASING.md)
 
 ## Research direction · Model Context Protocol (MCP)
 
-ArtifactHog includes a local-first read-only MCP server for verified offline evidence. I'm researching additional MCP workflows for structured incident triage, reproducible detection testing and controlled threat-intelligence enrichment. Future projects are research directions, not announced products. The design priorities are least privilege, explicit consent, auditability and synthetic test data.
+ArtifactHog includes a local-first read-only MCP server for verified offline evidence. I'm researching additional MCP workflows for structured incident triage, reproducible detection testing and controlled live threat-intelligence integrations. ArtifactHog already supports restricted offline Sigma rules and enrichment using local MISP exports. Future projects are research directions, not announced products. The design priorities are least privilege, explicit consent, auditability and synthetic test data.
 
 ## Currently building
 
