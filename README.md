@@ -167,20 +167,22 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **Japanese study companion for Spanish-speaking beginners**
 
-[![Repository version](https://img.shields.io/badge/repository-2.10.1-2ea44f?style=flat-square)](https://github.com/Worldsleaks/hikari-academy/blob/main/README.md)
+[![Repository version](https://img.shields.io/badge/repository-2.11.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/hikari-academy/blob/main/README.md)
 [![Practice](https://img.shields.io/badge/practice-guest-52529b?style=flat-square)](https://hikari-academy.vercel.app/practice.html)
 
-- 12 guided N5 lessons and 204 route steps linked to KanaForge 0.19.0, with integrated grammar, vocabulary, reading and optional listening practice.
+- 12 guided N5 lessons and 204 route steps linked to KanaForge 0.20.0, with integrated grammar, vocabulary, reading and optional listening practice.
 - 36 guided grammar topics with 144 base practice targets, adaptive study recommendations, optional prerequisite support, and resumable focused practice based on shared readiness evidence.
 - 97 contextual study materials (37 readings, 24 conversations, 36 listening scripts) with turn-by-turn rehearsal, recorded audio, and assistance-aware comprehension practice.
 - Personalized 5/10/15/30-minute sessions, 7/30/90-day comparisons and adaptive diagnostic exams.
 - Compact, responsive lesson navigation, keyboard and touch improvements, offline practice and account-based cross-device progress.
 - Versioned exam replay and conflict-aware cross-device progress without storing typed answers.
-- Tested direct PWA upgrades from 1.5.0, 2.9.2 and 2.10.0 to 2.10.1 in Chromium and WebKit, preserving study history, retired paused items and offline sessions.
+- Tested direct PWA upgrades from 1.5.0, 2.9.2 and 2.10.1 to 2.11.0 in Chromium and WebKit, preserving study history, retired paused items and offline sessions.
 - Explicit feedback on valid alternatives and allowed formatting, with 24 contextual variants and no stored typed responses.
 - Optional delayed context checks distinguish recognition, production and independent practice after at least 24 hours; no changes to the review scheduler or existing progress.
 
 - Device-local study text enlargement, Japanese IME composition protection and accessible Japanese text spans.
+
+- Optional concept-specific reinforcement, private immediate contrast feedback and resumable targeted practice.
 
 **[Open Hikari](https://hikari-academy.vercel.app)** · [Try without an account](https://hikari-academy.vercel.app/practice.html)
 
