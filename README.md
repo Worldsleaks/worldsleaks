@@ -139,7 +139,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **Open-source Japanese learning engine · MIT**
 
-[![Version](https://img.shields.io/badge/version-0.19.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.20.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
 [![MIT](https://img.shields.io/badge/license-MIT-0d9488?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/LICENSE)
 
 - 208 core hiragana/katakana entries and phonetics analysis.
@@ -154,6 +154,8 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 - Opt-in delayed transfer evidence across 24 original context pairs; independent practice, assistance, exam exposure and first recorded contextual checks remain distinct.
 
+- Editorial contrast explanations for 48 exact distractors across 24 anchors, with outcome-only conceptual reinforcement recommendations.
+
 **[Explore KanaForge](https://github.com/Worldsleaks/kanaforge)** · [Documentation](https://github.com/Worldsleaks/kanaforge/blob/main/README.md)
 
 </td>
@@ -163,7 +165,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **Japanese study companion for Spanish-speaking beginners**
 
-[![Repository version](https://img.shields.io/badge/repository-2.10.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/hikari-academy/blob/main/README.md)
+[![Repository version](https://img.shields.io/badge/repository-2.10.1-2ea44f?style=flat-square)](https://github.com/Worldsleaks/hikari-academy/blob/main/README.md)
 [![Practice](https://img.shields.io/badge/practice-guest-52529b?style=flat-square)](https://hikari-academy.vercel.app/practice.html)
 
 - 12 guided N5 lessons and 204 route steps linked to KanaForge 0.19.0, with integrated grammar, vocabulary, reading and optional listening practice.
@@ -172,9 +174,11 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 - Personalized 5/10/15/30-minute sessions, 7/30/90-day comparisons and adaptive diagnostic exams.
 - Compact, responsive lesson navigation, keyboard and touch improvements, offline practice and account-based cross-device progress.
 - Versioned exam replay and conflict-aware cross-device progress without storing typed answers.
-- Tested direct PWA upgrades from 1.5.0, 2.9.1 and 2.9.2 to 2.10.0 in Chromium and WebKit, preserving study history, retired paused items and offline sessions.
+- Tested direct PWA upgrades from 1.5.0, 2.9.2 and 2.10.0 to 2.10.1 in Chromium and WebKit, preserving study history, retired paused items and offline sessions.
 - Explicit feedback on valid alternatives and allowed formatting, with 24 contextual variants and no stored typed responses.
 - Optional delayed context checks distinguish recognition, production and independent practice after at least 24 hours; no changes to the review scheduler or existing progress.
+
+- Device-local study text enlargement, Japanese IME composition protection and accessible Japanese text spans.
 
 **[Open Hikari](https://hikari-academy.vercel.app)** · [Try without an account](https://hikari-academy.vercel.app/practice.html)
 
