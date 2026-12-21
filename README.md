@@ -139,7 +139,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **Open-source Japanese learning engine · MIT**
 
-[![Version](https://img.shields.io/badge/version-0.20.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.21.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
 [![MIT](https://img.shields.io/badge/license-MIT-0d9488?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/LICENSE)
 
 - 208 core hiragana/katakana entries and phonetics analysis.
@@ -155,6 +155,8 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 - Opt-in delayed transfer evidence across 24 original context pairs; independent practice, assistance, exam exposure and first recorded contextual checks remain distinct.
 
 - Editorial contrast explanations for 48 exact distractors across 24 anchors, with outcome-only conceptual reinforcement recommendations.
+
+- Cumulative evidence across 144 immutable course anchors at 1, 7 and 30 days, with optional diversified recall checks.
 
 **[Explore KanaForge](https://github.com/Worldsleaks/kanaforge)** · [Documentation](https://github.com/Worldsleaks/kanaforge/blob/main/README.md)
 
