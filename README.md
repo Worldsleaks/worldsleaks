@@ -24,33 +24,34 @@ Beyond cybersecurity, I build software and interactive experiences, especially p
 
 ### [ArtifactHog](https://github.com/Worldsleaks/ArtifactHog)
 
-**Cross-platform DFIR · evidence acquisition, integrity verification and release engineering**
-
-[![ArtifactHog project artwork](https://raw.githubusercontent.com/Worldsleaks/ArtifactHog/main/assets/artifacthog-banner.png)](https://github.com/Worldsleaks/ArtifactHog)
+**Cross-platform DFIR · acquisition, independent verification, forensic analysis and MCP**
 
 [![Windows CI](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-windows.yml/badge.svg)](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-windows.yml)
 [![Linux CI](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-linux.yml/badge.svg)](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-linux.yml)
 [![Verify CI](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-verify.yml/badge.svg)](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-verify.yml)
+[![Analyst CI](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-analyst.yml/badge.svg)](https://github.com/Worldsleaks/ArtifactHog/actions/workflows/validate-analyst.yml)
 [![Stars](https://img.shields.io/github/stars/Worldsleaks/ArtifactHog?style=flat-square&logo=github)](https://github.com/Worldsleaks/ArtifactHog/stargazers)
 
-A toolkit for authorized live evidence acquisition and offline validation, with independent Windows and Linux collectors and a versioned evidence contract.
+A toolkit for authorized live evidence acquisition and offline forensic analysis. Independent Windows and Linux collectors share a versioned evidence contract, with verified provenance references and a local read-only MCP interface.
 
 | Component | Capabilities |
 | :--- | :--- |
-| **Windows collector** | PowerShell 5.1/7; system, process, network and EVTX artefacts |
-| **Linux collector** | Static Go executable; process, system, network, service and log artefacts; four architecture builds |
-| **ArtifactHog Verify** | Read-only integrity validation of sealed directories and ZIPs on Windows, Linux and macOS; SHA-256, path checks and machine-readable results |
+| **Windows collector** | PowerShell 5.1/7; system, process, network and native EVTX acquisition; UTC timestamps |
+| **Linux collector** | Static Go executable; process, system, network, service and log artefacts; four architecture builds; Quick, Standard and Deep profiles |
+| **ArtifactHog Verify** | Read-only integrity validation of sealed directories and ZIPs on Windows, Linux and macOS; SHA-256, path checks, v1 status-envelope validation and machine-readable results |
+| **Analyst engine** | UTC timelines, candidate PID correlations, Linux TCP/UDP snapshots, HTML/CSV/JSON reports and report checksums |
+| **MCP** | Local stdio, read-only verified case catalogue, paginated timeline search and evidence references; explicit model-access consent |
 | **Release engineering** | Automated candidate builds, scoped CycloneDX SBOM, checksums and a gated build-provenance workflow |
 
-[Explore ArtifactHog](https://github.com/Worldsleaks/ArtifactHog) · [Verify](https://github.com/Worldsleaks/ArtifactHog/tree/main/verify) · [Evidence contract](https://github.com/Worldsleaks/ArtifactHog/tree/main/schemas) · [Roadmap](https://github.com/Worldsleaks/ArtifactHog/blob/main/ROADMAP.md) · [CI downloads](https://github.com/Worldsleaks/ArtifactHog/actions)
+[Explore ArtifactHog](https://github.com/Worldsleaks/ArtifactHog) · [Analyst & MCP](https://github.com/Worldsleaks/ArtifactHog/tree/main/analyst) · [Verify](https://github.com/Worldsleaks/ArtifactHog/tree/main/verify) · [Evidence contract](https://github.com/Worldsleaks/ArtifactHog/tree/main/schemas) · [Roadmap](https://github.com/Worldsleaks/ArtifactHog/blob/main/ROADMAP.md) · [CI downloads](https://github.com/Worldsleaks/ArtifactHog/actions)
 
-*Public repository · 2.2.0-rc.1 published prerelease · 2.2.0-rc.2 hotfix source validated in CI · Enterprise validation pending.*
+*Public repository · 3.0.0-rc.2 source candidate · latest published prerelease 2.2.0-rc.1 · enterprise validation pending.*
 
 [Published prerelease](https://github.com/Worldsleaks/ArtifactHog/releases/tag/v2.2.0-rc.1) · [Current candidate source and build instructions](https://github.com/Worldsleaks/ArtifactHog/blob/main/RELEASING.md)
 
 ## Research direction · Model Context Protocol (MCP)
 
-I'm exploring secure, local-first MCP integrations for security analysts: verified evidence access, structured incident triage, reproducible detection testing and controlled threat-intelligence enrichment. These are research directions, not announced products. The design priorities are least privilege, read-only tools by default, explicit consent, auditability and synthetic test data.
+ArtifactHog includes a local-first read-only MCP server for verified offline evidence. I'm researching additional MCP workflows for structured incident triage, reproducible detection testing and controlled threat-intelligence enrichment. Future projects are research directions, not announced products. The design priorities are least privilege, explicit consent, auditability and synthetic test data.
 
 ## Currently building
 
@@ -100,7 +101,7 @@ A public knowledge-sharing project dedicated to web application security, auditi
 | Security Operations & alert triage | PowerShell, Go, Python & Bash |
 | Incident response & endpoint forensics | Git, CI/CD and reproducible testing |
 | Threat hunting & detection logic | Web development and game engineering |
-| SIEM, EDR & network telemetry | Automation, MCP research & evidence-oriented tooling |
+| SIEM, EDR & network telemetry | Automation, MCP integrations & evidence-oriented tooling |
 
 ### Toolbox
 
