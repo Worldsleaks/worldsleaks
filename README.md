@@ -141,7 +141,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **Open-source Japanese learning engine · MIT**
 
-[![Version](https://img.shields.io/badge/version-0.23.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.24.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
 [![MIT](https://img.shields.io/badge/license-MIT-0d9488?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/LICENSE)
 
 - 208 core hiragana/katakana entries and phonetics analysis.
@@ -151,6 +151,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 - 36 guided grammar topics with 72 annotated examples and common pitfalls; study is separate from scored practice.
 - Editor-stage safeguards, curated answer alternatives, optional local feedback and 24 context variants linked to recent unresolved mistakes; historical banks and IDs preserved.
 - Dependency-free JavaScript, Node.js CLI and offline-friendly library.
+- 0.24.0: deterministic portable curriculum manifest (12 lessons, 36 concepts, 144 anchors) and strict KotobaBridge v1 context request validation, using the existing planner without changing grades or scheduling. [Interop contract](https://github.com/Worldsleaks/kanaforge/blob/main/docs/INTEROPERABILITY.md).
 
 - Repeatable editorial and grading audit covering active and historical exercises; append-only prompt corrections and canonical kana contrast diagnostics.
 
@@ -204,18 +205,18 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 <a href="https://github.com/Worldsleaks/KotobaBridge"><img align="right" src="https://raw.githubusercontent.com/Worldsleaks/KotobaBridge/main/assets/kotobabridge-logo.png" alt="KotobaBridge logo: red Japanese bridge connecting reading and conversation" width="108"></a>
 
-**Local-first Japanese text analysis · v0.4.0 · MIT**
+**Local-first Japanese text analysis · v0.5.0 · MIT**
 
-[![Version](https://img.shields.io/badge/version-0.4.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/KotobaBridge/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.5.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/KotobaBridge/blob/main/CHANGELOG.md)
 [![CI](https://github.com/Worldsleaks/KotobaBridge/actions/workflows/ci.yml/badge.svg)](https://github.com/Worldsleaks/KotobaBridge/actions/workflows/ci.yml)
 
 - Lossless Japanese word segmentation with UTF-16 and Unicode code-point offsets; original v1 API preserved.
 - 261 authored form records / 185 sense IDs, 1,096 normalized lookup forms and 1,149 indexed candidates. Explicit Japanese verb/adjective inflection classes, readings, ambiguity and overlapping ranges.
 - Opt-in rich schema v2 plus selected local JMdict-simplified import with recorded source hash, usage tags and separate CC BY-SA 4.0 attribution. No upstream dictionary bundled; synthetic importer validation only.
-- Dependency-free JavaScript library and CLI, conservative learning interfaces and an independently smoke-tested legacy Godot interchange example.
+- Dependency-free JavaScript library and CLI; strict UTF-8 reader import, lossless text partitions, conservative or explicitly selected whole-span furigana and portable reader schema. Legacy Godot interchange smoke-tested; native UI integration remains future work.
 - 13 explicit course concept associations; bounded, non-overlapping candidate selections produce minimal topic requests. KanaForge proposes optional canonical reinforcement and Hikari revalidates before practice. Nihongo Life remains planned; no contextual parser or proficiency assessment.
 
-**[Explore KotobaBridge](https://github.com/Worldsleaks/KotobaBridge)** · [Rich contract](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/RICH-ANALYSIS.md) · [Roadmap](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/ROADMAP.md) · [Deep scan](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/AUDIT-0.4.0.md) · [Context practice](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/CONTEXT-PRACTICE.md)
+**[Explore KotobaBridge](https://github.com/Worldsleaks/KotobaBridge)** · [Rich contract](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/RICH-ANALYSIS.md) · [Roadmap](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/ROADMAP.md) · [Deep scan](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/AUDIT-0.5.0.md) · [Reader](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/READER.md) · [Context practice](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/CONTEXT-PRACTICE.md)
 
 <a name="beyond-cybersecurity"></a>
 
