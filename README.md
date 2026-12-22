@@ -24,7 +24,7 @@ Evidence-driven investigations · Local-first engineering · Open source
 | [**ArtifactHog**](https://github.com/Worldsleaks/ArtifactHog) | Windows/Linux forensic collection, evidence verification and incident response. | [3.35.0](https://github.com/Worldsleaks/ArtifactHog/releases/tag/v3.35.0) |
 | [**ChronoForge**](https://github.com/Worldsleaks/chronoforge) | Offline forensic timelines, correlation and case review. | [0.10.0](https://github.com/Worldsleaks/chronoforge/blob/main/CHANGELOG.md) |
 | **BastionAnalyst** | Local SOC/DFIR workspace and read-only MCP. | 0.6.0 · Private development |
-| [**DFIR Atlas**](https://github.com/Worldsleaks/DFIR-Atlas) | Open-source DFIR/SOC scripts, utilities and supporting references (305 resources). | [0.6.0](https://github.com/Worldsleaks/DFIR-Atlas/blob/main/CHANGELOG.md) |
+| [**DFIR Atlas**](https://github.com/Worldsleaks/DFIR-Atlas) | Open-source DFIR/SOC scripts, utilities and supporting references (322 resources). | [0.7.0](https://github.com/Worldsleaks/DFIR-Atlas/blob/main/CHANGELOG.md) |
 | [**Bug Bounty Hub**](https://github.com/Worldsleaks/BugBountyHub) | Web security, auditing and defensive hardening resources. | Resources |
 
 **Workflow:** ArtifactHog → ChronoForge → Analyst review.
