@@ -141,7 +141,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **Open-source Japanese learning engine · MIT**
 
-[![Version](https://img.shields.io/badge/version-0.32.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.32.1-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
 [![MIT](https://img.shields.io/badge/license-MIT-0d9488?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/LICENSE)
 
 - 208 core hiragana/katakana entries and phonetics analysis.
@@ -151,6 +151,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 - 36 guided grammar topics with 72 annotated examples and common pitfalls; study is separate from scored practice.
 - Editor-stage safeguards, curated answer alternatives, optional local feedback and 24 context variants linked to recent unresolved mistakes; historical banks and IDs preserved.
 - Dependency-free JavaScript, Node.js CLI and offline-friendly library.
+- 0.32.1: consistent explicit unaided competence evidence, cumulative ledger reconstruction and isolated native/reader stack pilot with KotobaBridge 0.9.1. [Deep scan](https://github.com/Worldsleaks/kanaforge/blob/main/docs/AUDIT-0.32.1.md).
 - 0.32.0: unified read-only competency evidence across 36 concepts, 144 anchors, 12 contextual targets and 8 held-out probes; independent recognition/production and separate denominators, no composite proficiency score. [Deep scan](https://github.com/Worldsleaks/kanaforge/blob/main/docs/AUDIT-0.32.0.md).
 - 0.31.1: host-owned outcome ledger, atomic conflict-safe cross-batch replay and bounded capacity, no automatic persistence or credit. [Deep scan](https://github.com/Worldsleaks/kanaforge/blob/main/docs/AUDIT-0.31.1.md).
 - 0.31.0: portable context handoff and outcome contracts, bounded conflict-safe batch normalization and indexed native Godot interoperability; ordinary catalogue and grading unchanged. [Deep scan](https://github.com/Worldsleaks/kanaforge/blob/main/docs/AUDIT-0.31.0.md).
