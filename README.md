@@ -30,6 +30,8 @@ Evidence-driven investigations · Local-first engineering · Open source
 
 ## 🇯🇵 Japanese learning
 
+<img src="assets/japanese-learning-stack.jpg" alt="KotobaBridge, KanaForge, Hikari Academy and Nihongo Life — Japanese learning ecosystem" width="100%">
+
 | Project | Focus | Version |
 | :--- | :--- | :--- |
 | [**KanaForge**](https://github.com/Worldsleaks/kanaforge) | Japanese practice engine, adaptive assessment and retention. | [0.32.1](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md) |
