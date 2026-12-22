@@ -141,7 +141,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **Open-source Japanese learning engine · MIT**
 
-[![Version](https://img.shields.io/badge/version-0.30.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.30.1-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
 [![MIT](https://img.shields.io/badge/license-MIT-0d9488?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/LICENSE)
 
 - 208 core hiragana/katakana entries and phonetics analysis.
@@ -151,6 +151,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 - 36 guided grammar topics with 72 annotated examples and common pitfalls; study is separate from scored practice.
 - Editor-stage safeguards, curated answer alternatives, optional local feedback and 24 context variants linked to recent unresolved mistakes; historical banks and IDs preserved.
 - Dependency-free JavaScript, Node.js CLI and offline-friendly library.
+- 0.30.1: deterministic synthetic history audit (2,108 matrix/mixed histories), malformed-grade and assisted-recall evidence hotfixes, indexed KotobaBridge 0.7.2 parity; normal catalogue and cf-270 bank unchanged. [Deep scan](https://github.com/Worldsleaks/kanaforge/blob/main/docs/AUDIT-0.30.1.md).
 - 0.30.0: eight isolated first-recorded contextual transfer probes (four recognition/four production), same-skill prerequisites and 1/7/30-day family exposure gaps; normal catalogue and cf-270 bank unchanged. [Deep scan](https://github.com/Worldsleaks/kanaforge/blob/main/docs/AUDIT-0.30.0.md).
 - 0.29.0: separate foundation/context recall evidence at 1, 7 and 30 days; due-only contextual checks, no automatic credit, native KotobaBridge 0.7.0 interoperability; catalogue and cf-270 bank unchanged. [Deep scan](https://github.com/Worldsleaks/kanaforge/blob/main/docs/AUDIT-0.29.0.md).
 - 0.28.0: eight curated adaptive context routes covering 25 existing targets, schedule/reservation-aware proposals, conflict-safe outcome evidence; cf-270 bank and active catalogue unchanged. [Deep scan](https://github.com/Worldsleaks/kanaforge/blob/main/docs/AUDIT-0.28.0.md).
