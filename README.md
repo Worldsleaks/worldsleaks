@@ -198,17 +198,18 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 ### 言葉 [KotobaBridge](https://github.com/Worldsleaks/KotobaBridge)
 
-**Local-first Japanese text analysis · v0.1.0 · MIT**
+**Local-first Japanese text analysis · v0.2.0 · MIT**
 
-[![Version](https://img.shields.io/badge/version-0.1.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/KotobaBridge/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.2.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/KotobaBridge/blob/main/CHANGELOG.md)
 [![CI](https://github.com/Worldsleaks/KotobaBridge/actions/workflows/ci.yml/badge.svg)](https://github.com/Worldsleaks/KotobaBridge/actions/workflows/ci.yml)
 
-- Lossless Japanese word segmentation with UTF-16 and Unicode code-point offsets.
-- 57 original seed lexicon form entries / 51 sense IDs, conservative lexical candidates, Spanish glosses and an explicit caller-supplied profile.
-- Offline dependency-free JavaScript library and CLI, versioned JSON contracts, and an independently smoke-tested Godot interchange example.
-- Planned integration with KanaForge, Hikari and Nihongo Life; not yet integrated or a morphological parser, dictionary, or proficiency assessment.
+- Lossless Japanese word segmentation with UTF-16 and Unicode code-point offsets; original v1 API preserved.
+- 261 authored form records / 185 sense IDs, 1,096 normalized lookup forms and 1,149 indexed candidates. Explicit Japanese verb/adjective inflection classes, readings, ambiguity and overlapping ranges.
+- Opt-in rich schema v2 plus selected local JMdict-simplified import with recorded source hash, usage tags and separate CC BY-SA 4.0 attribution. No upstream dictionary bundled; synthetic importer validation only.
+- Dependency-free JavaScript library and CLI, conservative learning interfaces and an independently smoke-tested legacy Godot interchange example.
+- Planned KanaForge, Hikari and Nihongo Life integration; not a contextual morphological parser, proficiency assessment or already-integrated feature.
 
-**[Explore KotobaBridge](https://github.com/Worldsleaks/KotobaBridge)** · [Integration contract](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/INTEGRATION.md) · [Roadmap](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/ROADMAP.md)
+**[Explore KotobaBridge](https://github.com/Worldsleaks/KotobaBridge)** · [Rich contract](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/RICH-ANALYSIS.md) · [Roadmap](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/ROADMAP.md) · [Deep scan](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/AUDIT-0.2.0.md)
 
 <a name="beyond-cybersecurity"></a>
 
