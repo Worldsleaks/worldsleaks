@@ -141,7 +141,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **Open-source Japanese learning engine · MIT**
 
-[![Version](https://img.shields.io/badge/version-0.25.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.26.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
 [![MIT](https://img.shields.io/badge/license-MIT-0d9488?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/LICENSE)
 
 - 208 core hiragana/katakana entries and phonetics analysis.
@@ -151,6 +151,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 - 36 guided grammar topics with 72 annotated examples and common pitfalls; study is separate from scored practice.
 - Editor-stage safeguards, curated answer alternatives, optional local feedback and 24 context variants linked to recent unresolved mistakes; historical banks and IDs preserved.
 - Dependency-free JavaScript, Node.js CLI and offline-friendly library.
+- 0.26.0: thirteen contextual vocabulary and grammar corrections; 192 conjugation forms checked against golden answers, 184 shared with KotobaBridge 0.5.2. [Deep scan](https://github.com/Worldsleaks/kanaforge/blob/main/docs/AUDIT-0.26.0.md).
 - 0.25.0: ten targeted Japanese/Spanish editorial revisions, two added valid answer alternatives, current bank `cf-250`; active totals and previous scoring preserved. [Deep scan](https://github.com/Worldsleaks/kanaforge/blob/main/docs/AUDIT-0.25.0.md).
 - 0.24.0: deterministic portable curriculum manifest (12 lessons, 36 concepts, 144 anchors) and strict KotobaBridge v1 context request validation, using the existing planner without changing grades or scheduling. [Interop contract](https://github.com/Worldsleaks/kanaforge/blob/main/docs/INTEROPERABILITY.md).
 
