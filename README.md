@@ -35,8 +35,8 @@ Evidence-driven investigations · Local-first engineering · Open source
 
 | Project | Focus | Version |
 | :--- | :--- | :--- |
-| [**KanaForge**](https://github.com/Worldsleaks/kanaforge) | Japanese practice engine, adaptive assessment and retention. | [0.45.1](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md) |
-| [**KotobaBridge**](https://github.com/Worldsleaks/KotobaBridge) | Local Japanese text analysis, grammar and Godot interoperability. | [0.21.1](https://github.com/Worldsleaks/KotobaBridge/blob/main/CHANGELOG.md) |
+| [**KanaForge**](https://github.com/Worldsleaks/kanaforge) | Japanese practice engine, adaptive assessment and retention. | [0.46.1](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md) |
+| [**KotobaBridge**](https://github.com/Worldsleaks/KotobaBridge) | Local Japanese text analysis, grammar and Godot interoperability. | [0.22.1](https://github.com/Worldsleaks/KotobaBridge/blob/main/CHANGELOG.md) |
 | [**Hikari Academy**](https://hikari-academy.vercel.app) | Guided JLPT N5 study for Spanish-speaking learners. | [4.0.0 · Try it](https://hikari-academy.vercel.app/practice.html) |
 | **Nihongo Life** | Offline Japanese daily-life simulator built with Godot. | Private development |
 | **Nihongo Stack** | Offline compatibility, pinned native and Studio QA, plus study application readiness and historical evidence gates. | 0.6.0 · Private development |
