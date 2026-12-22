@@ -137,6 +137,8 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 ### かな [KanaForge](https://github.com/Worldsleaks/kanaforge)
 
+<a href="https://github.com/Worldsleaks/kanaforge"><img align="right" src="https://raw.githubusercontent.com/Worldsleaks/kanaforge/main/assets/kanaforge-logo.png" alt="KanaForge logo: an ivory anvil and vermilion brushstroke" width="108"></a>
+
 **Open-source Japanese learning engine · MIT**
 
 [![Version](https://img.shields.io/badge/version-0.23.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
@@ -168,7 +170,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **Japanese study companion for Spanish-speaking beginners**
 
-[![Repository version](https://img.shields.io/badge/repository-3.2.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/hikari-academy/blob/main/README.md)
+[![Production](https://img.shields.io/badge/production-3.2.0-2ea44f?style=flat-square)](https://hikari-academy.vercel.app)
 [![Practice](https://img.shields.io/badge/practice-guest-52529b?style=flat-square)](https://hikari-academy.vercel.app/practice.html)
 
 - 12 guided N5 lessons and 204 route steps linked to KanaForge 0.23.0, with integrated grammar, vocabulary, reading and optional listening practice.
