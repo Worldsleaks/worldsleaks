@@ -141,16 +141,17 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **Open-source Japanese learning engine · MIT**
 
-[![Version](https://img.shields.io/badge/version-0.26.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.27.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
 [![MIT](https://img.shields.io/badge/license-MIT-0d9488?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/LICENSE)
 
 - 208 core hiragana/katakana entries and phonetics analysis.
-- 2,543 active original Spanish-language practice exercises (2,173 in the initial kana stage), covering 12 lesson groups, 36 mastery anchors and 73 supplementary grammar subtopics.
+- 2,561 active original Spanish-language practice exercises (2,191 in the initial kana stage), covering 12 lesson groups, 36 mastery anchors and 77 supplementary grammar subtopics.
 - Versioned adaptive N5 diagnostics, 192 conjugation exercises and relative forgetting-priority estimates.
-- 544 vocabulary records, 37 readings, 24 conversations, 36 optional listening scripts and 114 contextual kanji.
+- 544 vocabulary records, 37 readings, 29 conversations, 36 optional listening scripts and 114 contextual kanji.
 - 36 guided grammar topics with 72 annotated examples and common pitfalls; study is separate from scored practice.
 - Editor-stage safeguards, curated answer alternatives, optional local feedback and 24 context variants linked to recent unresolved mistakes; historical banks and IDs preserved.
 - Dependency-free JavaScript, Node.js CLI and offline-friendly library.
+- 0.27.0: five original everyday dialogues and 18 new beginner contextual reading/grammar exercises; strict verbatim reading evidence and subtitle context interoperability with KotobaBridge 0.6.0. [Deep scan](https://github.com/Worldsleaks/kanaforge/blob/main/docs/AUDIT-0.27.0.md).
 - 0.26.0: thirteen contextual vocabulary and grammar corrections; 192 conjugation forms checked against golden answers, 184 shared with KotobaBridge 0.5.2. [Deep scan](https://github.com/Worldsleaks/kanaforge/blob/main/docs/AUDIT-0.26.0.md).
 - 0.25.0: ten targeted Japanese/Spanish editorial revisions, two added valid answer alternatives, current bank `cf-250`; active totals and previous scoring preserved. [Deep scan](https://github.com/Worldsleaks/kanaforge/blob/main/docs/AUDIT-0.25.0.md).
 - 0.24.0: deterministic portable curriculum manifest (12 lessons, 36 concepts, 144 anchors) and strict KotobaBridge v1 context request validation, using the existing planner without changing grades or scheduling. [Interop contract](https://github.com/Worldsleaks/kanaforge/blob/main/docs/INTEROPERABILITY.md).
