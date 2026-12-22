@@ -196,6 +196,20 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **KanaForge** supplies the reusable learning logic; **Hikari Academy** applies it in a guided web learning experience. Both use independently written practice aligned approximately with GENKI I objectives, without affiliation or reproduction of the textbook.
 
+### 言葉 [KotobaBridge](https://github.com/Worldsleaks/KotobaBridge)
+
+**Local-first Japanese text analysis · v0.1.0 · MIT**
+
+[![Version](https://img.shields.io/badge/version-0.1.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/KotobaBridge/blob/main/CHANGELOG.md)
+[![CI](https://github.com/Worldsleaks/KotobaBridge/actions/workflows/ci.yml/badge.svg)](https://github.com/Worldsleaks/KotobaBridge/actions/workflows/ci.yml)
+
+- Lossless Japanese word segmentation with UTF-16 and Unicode code-point offsets.
+- 57 original seed lexicon form entries / 51 sense IDs, conservative lexical candidates, Spanish glosses and an explicit caller-supplied profile.
+- Offline dependency-free JavaScript library and CLI, versioned JSON contracts, and an independently smoke-tested Godot interchange example.
+- Planned integration with KanaForge, Hikari and Nihongo Life; not yet integrated or a morphological parser, dictionary, or proficiency assessment.
+
+**[Explore KotobaBridge](https://github.com/Worldsleaks/KotobaBridge)** · [Integration contract](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/INTEGRATION.md) · [Roadmap](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/ROADMAP.md)
+
 <a name="beyond-cybersecurity"></a>
 
 ## 🌸 Beyond cybersecurity
