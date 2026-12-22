@@ -139,7 +139,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **Open-source Japanese learning engine · MIT**
 
-[![Version](https://img.shields.io/badge/version-0.21.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.22.1-2ea44f?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/CHANGELOG.md)
 [![MIT](https://img.shields.io/badge/license-MIT-0d9488?style=flat-square)](https://github.com/Worldsleaks/kanaforge/blob/main/LICENSE)
 
 - 208 core hiragana/katakana entries and phonetics analysis.
@@ -157,6 +157,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 - Editorial contrast explanations for 48 exact distractors across 24 anchors, with outcome-only conceptual reinforcement recommendations.
 
 - Cumulative evidence across 144 immutable course anchors at 1, 7 and 30 days, with optional diversified recall checks.
+- Read-only concept evidence bridge for KotobaBridge; reading never grants exercise or retention credit.
 
 **[Explore KanaForge](https://github.com/Worldsleaks/kanaforge)** · [Documentation](https://github.com/Worldsleaks/kanaforge/blob/main/README.md)
 
@@ -167,16 +168,16 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **Japanese study companion for Spanish-speaking beginners**
 
-[![Repository version](https://img.shields.io/badge/repository-3.0.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/hikari-academy/blob/main/README.md)
+[![Repository version](https://img.shields.io/badge/repository-3.1.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/hikari-academy/blob/main/README.md)
 [![Practice](https://img.shields.io/badge/practice-guest-52529b?style=flat-square)](https://hikari-academy.vercel.app/practice.html)
 
-- 12 guided N5 lessons and 204 route steps linked to KanaForge 0.21.0, with integrated grammar, vocabulary, reading and optional listening practice.
+- 12 guided N5 lessons and 204 route steps linked to KanaForge 0.22.1, with integrated grammar, vocabulary, reading and optional listening practice.
 - 36 guided grammar topics with 144 base practice targets, adaptive study recommendations, optional prerequisite support, and resumable focused practice based on shared readiness evidence.
 - 97 contextual study materials (37 readings, 24 conversations, 36 listening scripts) with turn-by-turn rehearsal, recorded audio, and assistance-aware comprehension practice.
 - Personalized 5/10/15/30-minute sessions, 7/30/90-day comparisons and adaptive diagnostic exams.
 - Compact, responsive lesson navigation, keyboard and touch improvements, offline practice and account-based cross-device progress.
 - Versioned exam replay and conflict-aware cross-device progress without storing typed answers.
-- Tested direct PWA upgrades from 1.5.0, 2.9.2 and 2.12.0 to 3.0.0 in Chromium and WebKit, preserving study history, retired paused items and offline sessions.
+- Tested direct PWA upgrades from 1.5.0, 2.9.2 and 2.12.0 to 3.1.0 in Chromium and WebKit, preserving study history, retired paused items and offline sessions.
 - Explicit feedback on valid alternatives and allowed formatting, with 24 contextual variants and no stored typed responses.
 - Optional delayed context checks distinguish recognition, production and independent practice after at least 24 hours; no changes to the review scheduler or existing progress.
 
@@ -187,6 +188,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 - Cumulative checks over 144 grammar anchors, with distinct recognition/production evidence and 24-hour, 7-day and 30-day horizons.
 
 - Unified optional study recommendations, shared exercise reservations and a four-stage learning methodology: understand, practice, recall and apply.
+- Local KotobaBridge reader with candidate-level topic links, Spanish glosses and read-only course evidence; no stored reading text or automatic credit.
 
 **[Open Hikari](https://hikari-academy.vercel.app)** · [Try without an account](https://hikari-academy.vercel.app/practice.html)
 
@@ -198,18 +200,18 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 ### 言葉 [KotobaBridge](https://github.com/Worldsleaks/KotobaBridge)
 
-**Local-first Japanese text analysis · v0.2.0 · MIT**
+**Local-first Japanese text analysis · v0.3.0 · MIT**
 
-[![Version](https://img.shields.io/badge/version-0.2.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/KotobaBridge/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.3.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/KotobaBridge/blob/main/CHANGELOG.md)
 [![CI](https://github.com/Worldsleaks/KotobaBridge/actions/workflows/ci.yml/badge.svg)](https://github.com/Worldsleaks/KotobaBridge/actions/workflows/ci.yml)
 
 - Lossless Japanese word segmentation with UTF-16 and Unicode code-point offsets; original v1 API preserved.
 - 261 authored form records / 185 sense IDs, 1,096 normalized lookup forms and 1,149 indexed candidates. Explicit Japanese verb/adjective inflection classes, readings, ambiguity and overlapping ranges.
 - Opt-in rich schema v2 plus selected local JMdict-simplified import with recorded source hash, usage tags and separate CC BY-SA 4.0 attribution. No upstream dictionary bundled; synthetic importer validation only.
 - Dependency-free JavaScript library and CLI, conservative learning interfaces and an independently smoke-tested legacy Godot interchange example.
-- Planned KanaForge, Hikari and Nihongo Life integration; not a contextual morphological parser, proficiency assessment or already-integrated feature.
+- 13 explicit candidate-level course concept mappings, integrated with KanaForge's read-only evidence and Hikari's local reader. Nihongo Life integration remains planned; not a contextual morphological parser or proficiency assessment.
 
-**[Explore KotobaBridge](https://github.com/Worldsleaks/KotobaBridge)** · [Rich contract](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/RICH-ANALYSIS.md) · [Roadmap](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/ROADMAP.md) · [Deep scan](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/AUDIT-0.2.0.md)
+**[Explore KotobaBridge](https://github.com/Worldsleaks/KotobaBridge)** · [Rich contract](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/RICH-ANALYSIS.md) · [Roadmap](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/ROADMAP.md) · [Deep scan](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/AUDIT-0.3.0.md) · [Course bridge](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/COURSE-BRIDGE.md)
 
 <a name="beyond-cybersecurity"></a>
 
