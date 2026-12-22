@@ -170,16 +170,16 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 **Japanese study companion for Spanish-speaking beginners**
 
-[![Production](https://img.shields.io/badge/production-3.2.0-2ea44f?style=flat-square)](https://hikari-academy.vercel.app)
+[![Production](https://img.shields.io/badge/production-4.0.0-2ea44f?style=flat-square)](https://hikari-academy.vercel.app)
 [![Practice](https://img.shields.io/badge/practice-guest-52529b?style=flat-square)](https://hikari-academy.vercel.app/practice.html)
 
 - 12 guided N5 lessons and 204 route steps linked to KanaForge 0.23.0, with integrated grammar, vocabulary, reading and optional listening practice.
 - 36 guided grammar topics with 144 base practice targets, adaptive study recommendations, optional prerequisite support, and resumable focused practice based on shared readiness evidence.
 - 97 contextual study materials (37 readings, 24 conversations, 36 listening scripts) with turn-by-turn rehearsal, recorded audio, and assistance-aware comprehension practice.
 - Personalized 5/10/15/30-minute sessions, 7/30/90-day comparisons and adaptive diagnostic exams.
-- Compact, responsive lesson navigation, keyboard and touch improvements, offline practice and account-based cross-device progress.
+- Hikari 4.0: new Japanese editorial design across daily study, guided lessons, review, progress, reading and account screens; responsive desktop rail, tablet navigation and mobile bottom bar, with local WebP artwork and offline practice.
 - Versioned exam replay and conflict-aware cross-device progress without storing typed answers.
-- Tested direct PWA upgrades from 1.5.0, 2.9.2 and 2.12.0 to 3.2.0 in Chromium and WebKit, preserving study history, retired paused items and offline sessions.
+- Tested direct PWA upgrades from 1.5.0, 2.9.2, 2.12.0 and 3.2.0 to 4.0.0 in Chromium and WebKit, preserving study history, retired paused items and offline sessions.
 - Explicit feedback on valid alternatives and allowed formatting, with 24 contextual variants and no stored typed responses.
 - Optional delayed context checks distinguish recognition, production and independent practice after at least 24 hours; no changes to the review scheduler or existing progress.
 
