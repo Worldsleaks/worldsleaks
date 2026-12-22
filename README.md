@@ -208,20 +208,21 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 <a href="https://github.com/Worldsleaks/KotobaBridge"><img align="right" src="https://raw.githubusercontent.com/Worldsleaks/KotobaBridge/main/assets/kotobabridge-logo.png" alt="KotobaBridge logo: red Japanese bridge connecting reading and conversation" width="108"></a>
 
-**Local-first Japanese text analysis · v0.6.0 · MIT**
+**Local-first Japanese text analysis · v0.6.1 · MIT**
 
-[![Version](https://img.shields.io/badge/version-0.6.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/KotobaBridge/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.6.1-2ea44f?style=flat-square)](https://github.com/Worldsleaks/KotobaBridge/blob/main/CHANGELOG.md)
 [![CI](https://github.com/Worldsleaks/KotobaBridge/actions/workflows/ci.yml/badge.svg)](https://github.com/Worldsleaks/KotobaBridge/actions/workflows/ci.yml)
 
 - Lossless Japanese word segmentation with UTF-16 and Unicode code-point offsets; original v1 API preserved.
-- 265 authored form records / 185 sense IDs, 1,098 normalized lookup forms and 1,153 indexed candidates. Explicit Japanese verb/adjective inflection classes, readings, ambiguity and overlapping ranges.
+- 286 authored form records / 197 sense IDs, 1,119 normalized lookup forms and 1,174 indexed candidates. Explicit Japanese verb/adjective inflection classes, readings, ambiguity and overlapping ranges.
+- 0.6.1: optional common SRT/WebVTT compatibility, everyday expressions and conservative suppression of misleading course hints within fixed formulae.
 - 0.6.0: strict local plain-text SRT/WebVTT subtitle import, timeline lookup, exact source spans and selected-cue reading; no playback, upload or automatic study credit.
 - 0.5.1: separate 何 and 日本 reading candidates, reviewed beginner conjugation vectors and stricter explicit selection validation.
 - Opt-in rich schema v2 plus selected local JMdict-simplified import with recorded source hash, usage tags and separate CC BY-SA 4.0 attribution. No upstream dictionary bundled; pinned Spanish JMdict snapshot smoke verified 19 target words and 151 allowed candidate rows.
 - Dependency-free JavaScript library and CLI; strict UTF-8 reader import, lossless text partitions, conservative or explicitly selected whole-span furigana and portable reader schema. Legacy Godot interchange smoke-tested; native UI integration remains future work.
 - 13 explicit course concept associations; bounded, non-overlapping candidate selections produce minimal topic requests. KanaForge proposes optional canonical reinforcement and Hikari revalidates before practice. Nihongo Life remains planned; no contextual parser or proficiency assessment.
 
-**[Explore KotobaBridge](https://github.com/Worldsleaks/KotobaBridge)** · [Rich contract](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/RICH-ANALYSIS.md) · [Roadmap](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/ROADMAP.md) · [Deep scan](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/AUDIT-0.6.0.md) · [Subtitles](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/SUBTITLES.md) · [Reader](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/READER.md) · [Context practice](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/CONTEXT-PRACTICE.md)
+**[Explore KotobaBridge](https://github.com/Worldsleaks/KotobaBridge)** · [Rich contract](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/RICH-ANALYSIS.md) · [Roadmap](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/ROADMAP.md) · [Deep scan](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/AUDIT-0.6.1.md) · [Subtitles](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/SUBTITLES.md) · [Reader](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/READER.md) · [Context practice](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/CONTEXT-PRACTICE.md)
 
 <a name="beyond-cybersecurity"></a>
 
