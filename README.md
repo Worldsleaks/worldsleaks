@@ -16,8 +16,8 @@ Evidence-driven investigations · Local-first engineering · Open source
 
 ## 🛡️ Cybersecurity & DFIR
 
-<a href="https://github.com/Worldsleaks/ArtifactHog"><img src="https://raw.githubusercontent.com/Worldsleaks/ArtifactHog/main/assets/artifacthog-banner.png" alt="ArtifactHog" width="49%"></a>
-<a href="https://github.com/Worldsleaks/chronoforge"><img src="https://raw.githubusercontent.com/Worldsleaks/chronoforge/main/assets/chronoforge-banner.jpg" alt="ChronoForge" width="49%"></a>
+<a href="https://github.com/Worldsleaks/ArtifactHog"><img src="assets/artifacthog-profile.jpg" alt="ArtifactHog" width="49%"></a>
+<a href="https://github.com/Worldsleaks/chronoforge"><img src="assets/chronoforge-profile.jpg" alt="ChronoForge" width="49%"></a>
 
 | Project | Focus | Version |
 | :--- | :--- | :--- |
