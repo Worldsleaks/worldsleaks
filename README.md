@@ -214,13 +214,14 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 
 <a href="https://github.com/Worldsleaks/KotobaBridge"><img align="right" src="https://raw.githubusercontent.com/Worldsleaks/KotobaBridge/main/assets/kotobabridge-logo.png" alt="KotobaBridge logo: red Japanese bridge connecting reading and conversation" width="108"></a>
 
-**Local-first Japanese text analysis · v0.8.1 · MIT**
+**Local-first Japanese text analysis · v0.9.0 · MIT**
 
-[![Version](https://img.shields.io/badge/version-0.8.1-2ea44f?style=flat-square)](https://github.com/Worldsleaks/KotobaBridge/blob/main/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.9.0-2ea44f?style=flat-square)](https://github.com/Worldsleaks/KotobaBridge/blob/main/CHANGELOG.md)
 [![CI](https://github.com/Worldsleaks/KotobaBridge/actions/workflows/ci.yml/badge.svg)](https://github.com/Worldsleaks/KotobaBridge/actions/workflows/ci.yml)
 
 - Lossless Japanese word segmentation with UTF-16 and Unicode code-point offsets; original v1 API preserved.
 - 286 authored form records / 197 sense IDs, 1,119 normalized lookup forms and 1,174 indexed candidates. Explicit Japanese verb/adjective inflection classes, readings, ambiguity and overlapping ranges.
+- 0.9.0: eleven conservative whole-clause N5 grammar frames, contextual particle roles, exact Unicode spans and explicit abstention; no automatic credit or curriculum-map changes.
 - 0.8.1: strict bounded UTF-8/JSON handoff ingress, duplicate decoded-key rejection and canonical portable context.
 - 0.8.0: versioned portable context handoff, opaque host request identity, native indexed Godot and JS parity; no automatic learner credit.
 - 0.7.2: opt-in native indexed snapshots, isolated repeated-text projections and maximum-budget native/Node load tests; v1 contracts retained.
@@ -233,7 +234,7 @@ Local-first SOC/DFIR workstation for structured evidence intake, timeline and in
 - Dependency-free JavaScript library and CLI; strict UTF-8 reader import, lossless text partitions, conservative or explicitly selected whole-span furigana and portable reader schema. Legacy Godot interchange smoke-tested; native UI integration remains future work.
 - 13 explicit course concept associations; bounded, non-overlapping candidate selections produce minimal topic requests. KanaForge proposes optional canonical reinforcement and Hikari revalidates before practice. Nihongo Life remains planned; no contextual parser or proficiency assessment.
 
-**[Explore KotobaBridge](https://github.com/Worldsleaks/KotobaBridge)** · [Rich contract](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/RICH-ANALYSIS.md) · [Roadmap](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/ROADMAP.md) · [Deep scan](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/AUDIT-0.8.1.md) · [Godot packs](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/GODOT-PACK.md) · [Subtitles](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/SUBTITLES.md) · [Reader](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/READER.md) · [Context practice](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/CONTEXT-PRACTICE.md)
+**[Explore KotobaBridge](https://github.com/Worldsleaks/KotobaBridge)** · [Rich contract](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/RICH-ANALYSIS.md) · [Roadmap](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/ROADMAP.md) · [Deep scan](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/AUDIT-0.9.0.md) · [Godot packs](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/GODOT-PACK.md) · [Subtitles](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/SUBTITLES.md) · [Reader](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/READER.md) · [Context practice](https://github.com/Worldsleaks/KotobaBridge/blob/main/docs/CONTEXT-PRACTICE.md)
 
 <a name="beyond-cybersecurity"></a>
 
