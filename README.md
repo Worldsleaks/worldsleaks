@@ -39,9 +39,9 @@ Evidence-driven investigations · Local-first engineering · Open source
 | [**KotobaBridge**](https://github.com/Worldsleaks/KotobaBridge) | Local Japanese text analysis, grammar and Godot interoperability. | [0.27.0](https://github.com/Worldsleaks/KotobaBridge/blob/main/CHANGELOG.md) |
 | [**Hikari Academy**](https://hikari-academy.vercel.app) | Guided JLPT N5 study for Spanish-speaking learners. | [4.0.0 · Try it](https://hikari-academy.vercel.app/practice.html) |
 | **Nihongo Life** | Offline Japanese daily-life simulator built with Godot. | Private development |
-| **Nihongo Stack** | Offline compatibility, pinned host CI evidence, synthetic integration replay and release coordination. | 1.2.0 · Stable · Private |
+| **Nihongo Stack** | Offline compatibility, pinned host evidence, privacy-safe learning continuity audits and release coordination. | 1.3.0 · Stable · Private |
 
-**Learning ecosystem:** KotobaBridge and KanaForge provide reusable engines; Hikari and Nihongo Life are the study and immersive application layers, with further integration planned. Nihongo Stack coordinates exact engine compatibility, host candidate evidence and reproducible integration QA; application acceptance remains separate.
+**Learning ecosystem:** KotobaBridge and KanaForge provide reusable engines; Hikari and Nihongo Life are the study and immersive application layers, with further integration planned. Nihongo Stack coordinates exact engine compatibility, reproducible host integration and privacy-safe learning continuity audits; application acceptance and production migration remain separate.
 
 ## 🧰 Tech stack
 
